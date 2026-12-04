@@ -33,6 +33,15 @@ def test_retrieval_finds_the_section(retriever, question, expected, page):
     assert expected in [c.id for c in retriever.search(question, page=page, k=6)]
 
 
+def test_hiring_questions_get_the_bio_sections(retriever):
+    question = "Why should we hire you?"
+    chunks = chat.with_candidate_sections(question, retriever.search(question), retriever.chunks)
+    ids = [c.id for c in chunks]
+    assert set(chat.CANDIDATE_SECTIONS) <= set(ids) and len(ids) == len(set(ids))
+    other = retriever.search("fill rate", k=3)
+    assert chat.with_candidate_sections("fill rate", other, retriever.chunks) == other
+
+
 def test_retrieval_falls_back_to_the_overview(retriever):
     assert [c.id for c in retriever.search("hi")] == ["overview.about", "overview.bottom_line"]
 

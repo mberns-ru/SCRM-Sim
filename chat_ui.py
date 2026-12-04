@@ -183,7 +183,8 @@ def chat_drawer(page_path: str) -> None:
         st.markdown(question)
     with conversation.chat_message("assistant"):
         query = chat.retrieval_query(history, question)
-        chunks = retriever().search(query, page=page_path)
+        chunks = chat.with_candidate_sections(question, retriever().search(query, page=page_path),
+                                              retriever().chunks)
         with st.status(":shimmer[Searching the technical reference]", type="compact") as status:
             st.markdown("\n".join(f"- {c.page_title} › {c.title}" for c in chunks))
             status.update(label=f"Read {len(chunks)} sections of the technical reference", state="complete")
