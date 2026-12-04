@@ -7,6 +7,40 @@ from ui import PAPERS
 
 ROOT = Path(__file__).parent.parent
 
+# A short excerpt of the project's CLAUDE.md (the file itself is kept out of the repo).
+CLAUDE_MD_SNIPPET = """\
+# CLAUDE.md
+
+## Project overview
+
+A technical data science project, presented as a Streamlit dashboard: supply chain
+risk analytics for a fictional single-product pharmaceutical network. It walks from
+problem to data to methods to validation.
+
+## Structure
+
+- `app.py` — entry point; builds the sidebar navigation from `ui.PAGES`
+- `pages/` — one file per page (Problem, Data, Methods, Bayesian network,
+  Monte Carlo, Scenario simulator, Executive summary, ...)
+- `risk/` — no Streamlit: data loading, Bayesian network, Monte Carlo,
+  simulator; covered by pytest
+- `data/` — generated CSVs plus `generate_data.py` (seeded, deterministic)
+- `tests/` — pytest suite (`pytest` from the project root)
+
+## Style and conventions
+
+- Each main section ends with a "Key finding" that states the result
+  quantitatively, computed from the data rather than hard-coded.
+- Name the methods and distributions, state assumptions, and show how each
+  model is validated against `ground_truth.json`.
+- Model and data code in `risk/` stays free of Streamlit; pages only lay out.
+
+## Running
+
+    pip install -r requirements.txt
+    streamlit run app.py
+"""
+
 ui.page_header(
     "Workflow",
     "How this dashboard was built, from background research to the final summary.",
@@ -32,14 +66,12 @@ with ui.card():
     st.markdown(
         "Scaffolded the app with **Claude Code** in an **Anaconda** environment, "
         "starting from hand-drawn page sketches. A `CLAUDE.md` file gives Claude "
-        "Code the project context: the role, the page structure and how to run the app."
+        "Code the project context: the page structure, conventions and how to run the app."
     )
     md_col, sketch_col = st.columns(2, gap="large")
 
     with md_col:
-        claude_md = (ROOT / "CLAUDE.md").read_text(encoding="utf-8")
-        structure = claude_md[claude_md.index("## Structure") : claude_md.index("## Data")].strip()
-        st.code(structure, language="markdown")
+        st.code(CLAUDE_MD_SNIPPET, language="markdown")
         st.caption("Excerpt from CLAUDE.md")
 
     with sketch_col:

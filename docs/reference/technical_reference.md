@@ -1121,7 +1121,7 @@ with `python docs/reference/build_reference.py`.
 The Product X dashboard was built with Claude Code as the main development tool, in five steps shown on the
 Workflow page: (1) research papers on pharmaceutical supply chain risk and the models used to quantify it;
 (2) scaffold the Streamlit app from hand-drawn page sketches, with a `CLAUDE.md` file giving Claude Code the
-project context (the role, the page structure, conventions and how to run the app); (3) build the five-year
+project context (the page structure, conventions and how to run the app); (3) build the five-year
 dataset, with three real public data sources fetched once and cached; (4) add the Bayesian network and Monte
 Carlo models in `risk/`, tested with pytest and validated against the ground truth; (5) summarize the findings
 in an executive summary and a generated technical reference, which also grounds the dashboard's chat
