@@ -1,0 +1,455 @@
+eventtype,eventid,name,alertlevel,country,iso3,fromdate,todate,lat,lon
+EQ,1251573,Earthquake in Indonesia,Orange,Indonesia,IDN,2021-01-14,2021-01-14,-2.9778,118.9019
+TC,1000760,Tropical Cyclone ELOISE-21,Orange,"Mozambique, Zimbabwe, Madagascar, Miscellaneous (French) Indian Ocean Islands",MOZ,2021-01-17,2021-01-23,-20.4,34.0
+EQ,1252169,Earthquake in Argentina,Orange,Argentina,ARG,2021-01-19,2021-01-19,-31.8184,-68.8473
+FL,1100745,"Flood in Eswatini, Madagascar, Mozambique, South Africa, Zimbabwe",Orange,"Eswatini, Madagascar, Mozambique, South Africa, Zimbabwe",SWZ,2021-01-19,2021-01-31,-14.9061,50.2781
+TC,1000763,Tropical Cyclone ANA-21,Orange,Fiji,FJI,2021-01-30,2021-02-01,-23.1,179.6
+EQ,1254794,Earthquake in Philippines,Orange,Philippines,PHL,2021-02-07,2021-02-07,6.7833,125.2056
+FL,1100755,Flood in India,Orange,India,IND,2021-02-07,2021-02-07,30.2982,79.5672
+VO,1000012,Eruption  Taal,Orange,Philippines,PHL,2021-02-19,2021-07-08,14.002,120.993
+TC,1000772,Tropical Cyclone NIRAN-21,Red,"New Caledonia, Australia, Norfolk Island, Vanuatu",NCL,2021-03-01,2021-03-07,-27.3,175.7
+EQ,1258647,"Earthquake in Kermadec Islands, New Zealand",Orange,"Kermadec Islands, New Zealand",,2021-03-04,2021-03-04,-29.7347,-177.2817
+EQ,1261215,Earthquake in Algeria,Orange,Algeria,DZA,2021-03-18,2021-03-18,36.917,5.2064
+FL,1100810,Flood in Indonesia,Orange,Indonesia,IDN,2021-04-03,2021-04-10,-8.5152,125.8376
+VO,1000020,Eruption  Soufriere St. Vincent,Orange,Saint Vincent and the Grenadines,VCT,2021-04-09,2021-04-23,13.33,-61.18
+EQ,1265240,Earthquake in Islamic Republic of Iran,Orange,Islamic Republic of Iran,IRN,2021-04-18,2021-04-18,29.7874,50.6693
+EQ,1266651,Earthquake in India,Orange,India,IND,2021-04-28,2021-04-28,26.7824,92.4358
+FL,1100883,Flood in India,Orange,India,IND,2021-05-11,2021-05-17,10.8132,73.6805
+TC,1000782,Tropical Cyclone TAUKTAE-21,Red,"India, Pakistan",IND,2021-05-14,2021-05-17,20.8,71.3
+EQ,1269679,Earthquake in China,Red,China,CHN,2021-05-21,2021-05-21,25.7614,100.0076
+EQ,1269701,Earthquake in China,Orange,China,CHN,2021-05-21,2021-05-21,34.5864,98.2548
+VO,1000023,Eruption  Nyiragongo,Red,Democratic Republic of Congo,COD,2021-05-23,2021-06-04,-1.52,29.25
+FL,1100902,"Flood in Bangladesh, India",Red,"Bangladesh, India",BGD,2021-05-24,2021-05-31,23.456,85.2557
+TC,1000784,Tropical Cyclone YAAS-21,Red,India,IND,2021-05-24,2021-05-26,21.6,87.0
+TC,1000787,Tropical Cyclone KOGUMA-21,Orange,"Viet Nam, China, Laos",VNM,2021-06-12,2021-06-12,20.5,106.5
+EQ,1273121,Earthquake in Philippines,Orange,Philippines,PHL,2021-06-14,2021-06-14,7.7012,124.9959
+FL,1100932,Flood in China,Red,China,CHN,2021-06-20,2021-07-30,37.87,112.5453
+TC,1000795,Tropical Cyclone ELSA-21,Orange,"Barbados, Saint Lucia, Martinique, Saint Vincent and the Grenadines, Grenada, Dominica, Dominican Republic, Haiti, Cuba, United States, Jamaica, Trinidad and Tobago, Guadeloupe",VCT,2021-06-30,2021-07-09,43.0,-69.5
+FL,1100958,Flood in Germany,Orange,Germany,DEU,2021-07-13,2021-07-15,51.4789,7.5544
+FL,1100957,Flood in Belgium,Orange,Belgium,BEL,2021-07-14,2021-07-16,50.2592,4.9131
+TC,1000799,Tropical Cyclone IN-FA-21,Orange,"Japan, China",CHN,2021-07-16,2021-07-26,30.9,120.9
+TC,1000801,Tropical Cyclone CEMPAKA-21,Orange,China,CHN,2021-07-18,2021-07-23,20.0,107.3
+FL,1100977,Flood in India,Red,India,IND,2021-07-24,2021-10-01,31.2396,77.7198
+FL,1101010,Flood in Afghanistan,Orange,Afghanistan,AFG,2021-07-28,2021-07-31,35.4833,71.3145
+EQ,1279046,Earthquake in United States,Orange,United States,USA,2021-07-29,2021-07-29,55.3248,-157.8414
+EQ,1279075,Earthquake in Myanmar,Orange,Myanmar,MMR,2021-07-29,2021-07-29,22.8708,96.0075
+EQ,1279340,Earthquake in Peru-Ecuador Border Region,Orange,Peru-Ecuador Border Region,PER,2021-07-30,2021-07-30,-4.9344,-80.6023
+WF,1001771,Forest fires in Greece,Orange,Greece,GRC,2021-08-06,2021-08-07,38.8631,23.3398
+FL,1101029,Flood in China,Orange,China,CHN,2021-08-07,2021-08-26,29.5647,106.5479
+WF,1001892,Forest fires in Algeria,Orange,Algeria,DZA,2021-08-09,2021-08-15,36.5702,4.1999
+FL,1101031,Flood in Türkiye,Orange,Türkiye,TUR,2021-08-10,2021-08-12,41.8315,34.5954
+TC,1000814,Tropical Cyclone GRACE-21,Red,Mexico,MEX,2021-08-13,2021-08-21,19.6,-100.1
+EQ,1281677,Earthquake in Haiti,Red,Haiti,HTI,2021-08-14,2021-08-14,18.4079,-73.4753
+TC,1000817,Tropical Cyclone NORA-21,Orange,Mexico,MEX,2021-08-25,2021-08-30,25.3,-108.1
+TC,1000818,Tropical Cyclone IDA-21,Red,"United States, Cuba",CUB,2021-08-26,2021-08-30,32.6,-90.3
+FL,1101085,"Flood in China, Philippines, Taiwan",Orange,"China, Philippines, Taiwan",CHN,2021-09-06,2021-09-13,17.674,121.8847
+TC,1000824,Tropical Cyclone CHANTHU-21,Red,"China, Philippines",CHN,2021-09-06,2021-09-18,34.1,136.6
+TC,1000825,Tropical Cyclone OLAF-21,Orange,Mexico,MEX,2021-09-07,2021-09-11,24.4,-114.0
+EQ,1284957,Earthquake in Mexico,Orange,Mexico,MEX,2021-09-08,2021-09-08,16.994,-99.7829
+EQ,1285804,Earthquake in China,Orange,China,CHN,2021-09-15,2021-09-15,29.2165,105.4067
+VO,1000031,Eruption  La Palma,Orange,Spain,ESP,2021-09-19,2021-12-15,28.57,-17.83
+FL,1101109,Flood in China,Orange,China,CHN,2021-09-24,2021-10-08,37.0,112.0
+TC,1000834,Tropical Cyclone GULAB-21/SHAHEEN-21,Orange,Oman,OMN,2021-09-24,2021-10-03,23.8,57.4
+TC,1000837,Tropical Cyclone LIONROCK-21,Orange,"Viet Nam, China",VNM,2021-10-07,2021-10-10,20.8,106.6
+TC,1000839,Tropical Cyclone KOMPASU-21,Orange,"Viet Nam, Laos, China, Philippines",VNM,2021-10-10,2021-10-14,19.5,106.7
+TC,1000840,Tropical Cyclone PAMELA-21,Orange,Mexico,MEX,2021-10-10,2021-10-14,27.5,-101.5
+FL,1101125,Flood in India,Orange,India,IND,2021-10-12,2021-10-19,30.0417,79.0897
+FL,1101132,Flood in Nepal,Orange,Nepal,NPL,2021-10-16,2021-10-18,28.1084,84.0917
+TC,1000841,Tropical Cyclone RICK-21,Orange,Mexico,MEX,2021-10-22,2021-10-26,20.4,-103.1
+FL,1101205,Flood in Brazil,Orange,Brazil,BRA,2021-11-08,2022-01-08,-18.5265,-44.1589
+EQ,1295690,Earthquake in Iran,Orange,Iran,IRN,2021-11-14,2021-11-14,27.7361,56.0766
+FL,1101164,Flood in India,Orange,India,IND,2021-11-14,2021-11-18,15.9241,80.1864
+EQ,1298872,Earthquake in Peru,Red,Peru,PER,2021-11-28,2021-11-28,-4.4898,-76.8461
+TC,1000853,Tropical Cyclone RAI-21,Red,Philippines,PHL,2021-12-13,2021-12-20,19.8,113.0
+FL,1101219,Flood in Malaysia,Orange,Malaysia,MYS,2021-12-17,2021-12-19,4.8122,100.9798
+VO,1000036,Eruption  Hunga Tonga-Hunga Ha apai,Red,Tonga,TON,2021-12-20,2022-01-18,-20.536,-175.382
+EQ,1303929,Earthquake in Indonesia,Orange,Indonesia,IDN,2021-12-29,2021-12-29,-7.5924,127.5808
+EQ,1304967,Earthquake in China,Orange,China,CHN,2022-01-07,2022-01-07,37.8152,101.2775
+TC,1000858,Tropical Cyclone ANA-22,Orange,"Mozambique, Malawi, Miscellaneous (French) Indian Ocean Islands, Madagascar, Zimbabwe",MDG,2022-01-23,2022-01-24,-16.3,38.8
+EQ,1307299,Earthquake in Haiti,Red,Haiti,HTI,2022-01-24,2022-01-24,18.4723,-73.3346
+TC,1000859,Tropical Cyclone BATSIRAI-22,Red,Madagascar,MDG,2022-01-27,2022-02-08,-28.3,41.8
+FL,1101281,"Flood in France, Madagascar, Mauritius",Orange,"France, Madagascar, Mauritius",FRA,2022-02-01,2022-02-09,-18.8041,47.2272
+WF,1004136,Forest fires in Argentina,Orange,Argentina,ARG,2022-02-07,2022-02-23,-28.0147,-57.1938
+TC,1000866,Tropical Cyclone EMNATI-22,Red,Madagascar,MDG,2022-02-16,2022-02-24,-28.7,41.8
+TC,1000873,Tropical Cyclone GOMBE-22,Orange,Madagascar,MDG,2022-03-07,2022-03-12,-15.6,35.1
+FL,1101349,Flood in Philippines,Orange,Philippines,PHL,2022-04-03,2022-04-11,8.4007,124.71
+FL,1101354,Flood in South Africa,Orange,South Africa,ZAF,2022-04-09,2022-04-11,-29.8618,31.0099
+TC,1000883,Tropical Cyclone ASANI-22,Orange,India,IND,2022-05-07,2022-05-11,16.0,81.0
+FL,1101433,Flood in Brazil,Orange,Brazil,BRA,2022-05-23,2022-05-26,-7.0761,-36.0604
+FL,1101446,Flood in China,Orange,China,CHN,2022-05-26,2022-06-14,23.7468,114.6954
+TC,1000886,Tropical Cyclone AGATHA-22,Orange,Mexico,MEX,2022-05-28,2022-05-31,17.3,-94.9
+FL,1101522,Flood in Pakistan,Red,Pakistan,PAK,2022-06-14,2022-08-31,36.0,75.0
+EQ,1327560,Earthquake in Afghanistan,Red,Afghanistan,AFG,2022-06-21,2022-06-21,33.0924,69.5135
+EQ,1328006,Earthquake in Islamic Republic of Iran,Orange,Islamic Republic of Iran,IRN,2022-06-25,2022-06-25,26.7253,54.2613
+TC,1000891,Tropical Cyclone CHABA-22,Orange,China,CHN,2022-06-29,2022-07-02,22.0,110.8
+EQ,1328800,Earthquake in Islamic Republic of Iran,Orange,Islamic Republic of Iran,IRN,2022-07-01,2022-07-01,26.935,55.254
+EQ,1328816,Earthquake in Islamic Republic of Iran,Orange,Islamic Republic of Iran,IRN,2022-07-01,2022-07-01,26.8992,55.3207
+WF,1007792,"Forest fires in Germany, Czech Republic",Orange,"Germany, Czech Republic",DEU,2022-07-24,2022-07-29,50.8832,14.2839
+EQ,1332182,Earthquake in Philippines,Orange,Philippines,PHL,2022-07-27,2022-07-27,17.5613,120.8068
+FL,1101733,Flood in Ethiopia,Orange,Ethiopia,ETH,2022-08-01,2022-11-08,8.2504,34.5877
+FL,1101571,Flood in Japan,Orange,Japan,JPN,2022-08-03,2022-08-15,34.9332,138.0955
+WF,1008161,Forest fires in France,Orange,France,FRA,2022-08-09,2022-08-12,44.4789,-0.7243
+FL,1101588,Flood in India,Orange,India,IND,2022-08-11,2022-08-28,27.1303,80.8597
+TC,1000904,Tropical Cyclone FOUR-22,Orange,"India, Bangladesh",BGD,2022-08-18,2022-08-19,22.0,87.3
+TC,1000905,Tropical Cyclone MA-ON-22,Orange,"China, Viet Nam, Laos, Philippines",VNM,2022-08-21,2022-08-25,21.8,110.1
+FL,1101620,Flood in Nigeria,Orange,Nigeria,NGA,2022-08-27,2022-09-03,8.7282,5.7576
+TC,1000907,Tropical Cyclone HINNAMNOR-22,Orange,"Republic of Korea, Japan",JPN,2022-08-28,2022-09-06,36.5,130.6
+EQ,1336287,Earthquake in China,Orange,China,CHN,2022-09-05,2022-09-05,29.7263,102.279
+TC,1000913,Tropical Cyclone MUIFA-22,Orange,"China, Japan",CHN,2022-09-06,2022-09-16,39.3,122.1
+EQ,1337179,Earthquake in Papua New Guinea,Red,Papua New Guinea,PNG,2022-09-10,2022-09-10,-6.2557,146.4692
+FL,1101659,Flood in Nigeria,Red,Nigeria,NGA,2022-09-10,2022-10-26,4.763,6.0289
+TC,1000915,Tropical Cyclone NANMADOL-22,Orange,Japan,JPN,2022-09-12,2022-09-19,37.4,137.1
+FL,1101664,"Flood in China, Taiwan",Red,"China, Taiwan",CHN,2022-09-14,2022-09-16,31.2323,121.4692
+TC,1000916,Tropical Cyclone FIONA-22,Red,"Canada, Turks and Caicos Islands, Dominican Republic, Puerto Rico",DOM,2022-09-14,2022-09-24,48.4,-60.5
+EQ,1338219,Earthquake in China,Orange,China,CHN,2022-09-18,2022-09-18,23.1589,121.316
+TC,1000922,Tropical Cyclone NORU-22,Red,"Viet Nam, Laos, Philippines",VNM,2022-09-22,2022-09-28,16.0,107.8
+TC,1000923,Tropical Cyclone IAN-22,Red,"United States, Cuba",CUB,2022-09-23,2022-10-02,37.3,-78.2
+TC,1000929,Tropical Cyclone ORLENE-22,Orange,Mexico,MEX,2022-09-29,2022-10-04,24.0,-105.0
+EQ,1340649,Earthquake in Islamic Republic of Iran,Orange,Islamic Republic of Iran,IRN,2022-10-05,2022-10-05,38.5113,45.0375
+TC,1000933,Tropical Cyclone JULIA-22,Orange,Nicaragua,NIC,2022-10-06,2022-10-10,15.0,-91.6
+TC,1000937,Tropical Cyclone NESAT-22,Orange,"Viet Nam, China, Laos, Cambodia, Philippines",KHM,2022-10-14,2022-10-20,17.5,107.9
+FL,1101710,Flood in Philippines,Orange,Philippines,PHL,2022-10-17,2022-10-29,12.7503,122.7312
+TC,1000940,Tropical Cyclone ROSLYN-22,Red,Mexico,MEX,2022-10-20,2022-10-24,26.0,-101.0
+TC,1000941,Tropical Cyclone SITRANG-22,Orange,"Bangladesh, India, Myanmar, Bhutan",BGD,2022-10-23,2022-10-24,24.1,91.0
+FL,1101720,Flood in Bangladesh,Orange,Bangladesh,BGD,2022-10-24,2022-10-29,24.4769,90.2934
+EQ,1343617,Earthquake in Philippines,Orange,Philippines,PHL,2022-10-25,2022-10-25,17.6634,120.8142
+TC,1000944,Tropical Cyclone LISA-22,Orange,"Guatemala, Belize",GTM,2022-10-30,2022-11-05,21.2,-95.2
+EQ,1345475,Earthquake in Nepal,Orange,Nepal,NPL,2022-11-08,2022-11-08,29.2742,81.1486
+EQ,1347183,Earthquake in Indonesia,Red,Indonesia,IDN,2022-11-21,2022-11-21,-6.8531,107.0946
+EQ,1347295,Earthquake in Solomon Is.,Orange,Solomon Is.,SLB,2022-11-22,2022-11-22,-9.7963,159.5959
+EQ,1347428,Earthquake in Türkiye,Orange,Türkiye,TUR,2022-11-23,2022-11-23,40.8471,30.967
+VO,1000057,Eruption  Semeru,Orange,Indonesia,IDN,2022-12-04,2022-12-07,-8.108,112.922
+TC,1000950,Tropical Cyclone MANDOUS-22,Orange,"India, Sri Lanka",IND,2022-12-07,2022-12-10,12.9,80.1
+FL,1101778,Flood in Philippines,Orange,Philippines,PHL,2022-12-10,2023-01-23,11.3278,124.9976
+FL,1101787,Flood in Democratic Republic of the Congo,Orange,Democratic Republic of the Congo,COD,2022-12-13,2022-12-15,-5.7974,13.4948
+EQ,1353543,Earthquake in Vanuatu,Orange,Vanuatu,VUT,2023-01-08,2023-01-08,-14.9383,166.8778
+EQ,1353717,Earthquake in Indonesia,Orange,Indonesia,,2023-01-09,2023-01-09,-7.0852,130.0391
+EQ,1354791,Earthquake in Islamic Republic of Iran,Orange,Islamic Republic of Iran,IRN,2023-01-18,2023-01-18,38.4114,44.9348
+EQ,1356352,Earthquake in Islamic Republic of Iran,Orange,Islamic Republic of Iran,IRN,2023-01-28,2023-01-28,38.4239,44.9091
+EQ,1356811,Earthquake in Philippines,Orange,Philippines,PHL,2023-02-01,2023-02-01,7.7456,126.055
+WF,1011800,Forest fires in Chile,Orange,Chile,CHL,2023-02-02,2023-02-10,-36.6524,-72.8559
+WF,1012119,Forest fires in Chile,Red,Chile,CHL,2023-02-02,2023-02-15,-36.6493,-72.8564
+EQ,1357372,Earthquake in Türkiye,Red,Türkiye,TUR,2023-02-06,2023-02-06,37.1736,37.032
+EQ,1357374,Earthquake in Türkiye,Orange,Türkiye,TUR,2023-02-06,2023-02-06,37.1272,36.9426
+EQ,1357560,Earthquake in Türkiye,Red,Türkiye,TUR,2023-02-06,2023-02-06,38.0235,37.203
+EQ,1357591,Earthquake in Türkiye,Orange,Türkiye,TUR,2023-02-06,2023-02-06,38.0605,36.537
+TC,1000961,Tropical Cyclone FREDDY-23,Red,"Mozambique, Madagascar",MDG,2023-02-06,2023-03-12,-17.5,36.9
+EQ,1359959,Earthquake in Philippines,Orange,Philippines,PHL,2023-02-15,2023-02-15,12.334,123.8677
+EQ,1360964,Earthquake in Türkiye,Orange,Türkiye,TUR,2023-02-20,2023-02-20,36.1094,36.0165
+TC,1000965,Tropical Cyclone JUDY-23,Red,Vanuatu,VUT,2023-02-27,2023-03-03,-26.1,179.8
+TC,1000966,Tropical Cyclone KEVIN-23,Red,Vanuatu,VUT,2023-03-01,2023-03-05,-27.2,-174.5
+FL,1101890,Flood in Malawi,Orange,Malawi,MWI,2023-03-13,2023-03-16,-15.3064,35.3281
+EQ,1365556,Earthquake in Ecuador,Red,Ecuador,ECU,2023-03-18,2023-03-18,-2.8273,-79.8628
+FL,1101908,Flood in Somalia,Orange,Somalia,SOM,2023-03-20,2023-04-14,2.3372,42.2849
+FL,1101919,Flood in Democratic Republic of Congo,Orange,Democratic Republic of Congo,COD,2023-04-01,2023-04-15,-5.901,29.1779
+EQ,1367745,Earthquake in Papua New Guinea,Orange,Papua New Guinea,PNG,2023-04-02,2023-04-02,-4.3258,143.1593
+EQ,1370936,Earthquake in Indonesia,Orange,Indonesia,IDN,2023-04-24,2023-04-24,-0.7985,98.5237
+FL,1101977,Flood in Rwanda,Orange,Rwanda,RWA,2023-05-01,2023-05-03,-1.581,29.927
+FL,1101981,Flood in Democratic Republic of Congo,Orange,Democratic Republic of Congo,COD,2023-05-01,2023-05-10,0.7795,24.2691
+TC,1000970,Tropical Cyclone MOCHA-23,Red,Myanmar,MMR,2023-05-11,2023-05-14,20.8,93.1
+FL,1102000,"Flood in Bangladesh, India, Myanmar",Red,"Bangladesh, India, Myanmar",BGD,2023-05-13,2023-05-15,20.15,92.9
+TC,1000972,Tropical Cyclone MAWAR-23,Red,"Northern Mariana Islands, Guam, Philippines, Japan, China",GUM,2023-05-20,2023-06-03,30.7,138.1
+WF,1014619,Forest fires in Canada,Orange,Canada,CAN,2023-06-01,2023-06-17,53.0134,-75.5055
+EQ,1376865,Earthquake in Peru,Orange,Peru,PER,2023-06-03,2023-06-03,-15.7173,-71.7368
+TC,1000975,Tropical Cyclone BIPARJOY-23,Orange,"India, Pakistan",IND,2023-06-06,2023-06-15,23.4,68.7
+VO,1000072,Eruption  Mayon,Orange,Philippines,PHL,2023-06-09,2023-08-01,13.257,123.685
+FL,1102077,"Flood in India, Pakistan",Orange,"India, Pakistan",IND,2023-06-14,2023-06-16,22.385,71.7453
+EQ,1379142,Earthquake in Papua New Guinea,Orange,Papua New Guinea,PNG,2023-06-19,2023-06-19,-4.4654,144.8717
+FL,1102095,Flood in China,Orange,China,CHN,2023-06-27,2023-07-23,30.1534,120.076
+FL,1102135,Flood in India,Orange,India,IND,2023-07-07,2023-07-10,31.8168,77.3493
+WF,1015913,Forest fires in Greece,Orange,Greece,GRC,2023-07-18,2023-07-27,36.1461,27.9454
+TC,1000985,Tropical Cyclone DOKSURI-23,Red,"China, Philippines",CHN,2023-07-21,2023-07-28,25.7,118.4
+WF,1015944,Forest fires in Algeria,Orange,Algeria,DZA,2023-07-23,2023-07-25,36.7724,4.7743
+WF,1015963,Forest fires in Italy,Orange,Italy,ITA,2023-07-24,2023-07-26,38.1288,13.1187
+WF,1015980,Forest fires in Tunisia,Orange,Tunisia,TUN,2023-07-24,2023-07-25,36.9562,8.8349
+TC,1000986,Tropical Cyclone KHANUN-23,Orange,Japan,JPN,2023-07-27,2023-08-10,38.7,127.4
+TC,1000987,Tropical Cyclone FOUR-23,Orange,"Bangladesh, India, Myanmar",BGD,2023-07-31,2023-08-01,21.9,90.4
+EQ,1385761,Earthquake in China,Orange,China,CHN,2023-08-05,2023-08-05,37.2108,116.3785
+WF,1016286,Forest fires in United States,Orange,United States,USA,2023-08-09,2023-08-09,20.8981,-156.6759
+FL,1102192,Flood in Pakistan,Orange,Pakistan,PAK,2023-08-16,2023-08-18,31.0,72.0
+TC,1000993,Tropical Cyclone HILARY-23,Orange,Mexico,MEX,2023-08-16,2023-08-21,44.6,-115.5
+EQ,1387441,Earthquake in Colombia,Orange,Colombia,COL,2023-08-17,2023-08-17,4.2142,-73.6065
+WF,1016606,Forest fires in Greece,Orange,Greece,GRC,2023-08-19,2023-09-02,40.9741,25.9573
+TC,1000996,Tropical Cyclone FRANKLIN-23,Orange,"Bermuda, Turks and Caicos Islands, Dominican Republic, Haiti",HTI,2023-08-20,2023-09-01,39.5,-53.8
+TC,1000999,Tropical Cyclone SAOLA-23,Red,"China, Philippines",CHN,2023-08-23,2023-09-03,20.7,109.0
+TC,1001000,Tropical Cyclone IDALIA-23,Orange,United States,USA,2023-08-26,2023-09-02,32.0,-62.7
+TC,1001002,Tropical Cyclone HAIKUI-23,Red,China,CHN,2023-08-28,2023-09-04,23.7,117.3
+EQ,1390643,Earthquake in Morocco,Red,Morocco,MAR,2023-09-08,2023-09-08,31.07,-8.3815
+FL,1102204,Flood in Libya,Red,Libya,LBY,2023-09-08,2023-09-14,32.7594,22.6383
+TC,1001018,Tropical Cyclone KOINU-23,Red,"China, Japan, Philippines",CHN,2023-09-29,2023-10-10,20.8,110.3
+EQ,1394274,Earthquake in Nepal,Orange,Nepal,NPL,2023-10-03,2023-10-03,29.4987,81.253
+TC,1001019,Tropical Cyclone LIDIA-23,Red,Mexico,MEX,2023-10-03,2023-10-11,22.5,-102.5
+FL,1102258,Flood in Somalia,Orange,Somalia,SOM,2023-10-04,2023-12-06,8.3677,49.0834
+EQ,1394952,Earthquake in Afghanistan,Red,Afghanistan,AFG,2023-10-07,2023-10-07,34.6102,61.9242
+EQ,1394954,Earthquake in Afghanistan,Orange,Afghanistan,AFG,2023-10-07,2023-10-07,34.5414,61.9547
+EQ,1394958,Earthquake in Afghanistan,Red,Afghanistan,AFG,2023-10-07,2023-10-07,34.5743,61.9037
+EQ,1394961,Earthquake in Afghanistan,Red,Afghanistan,AFG,2023-10-07,2023-10-07,34.6391,62.0327
+EQ,1394967,Earthquake in Papua New Guinea,Orange,Papua New Guinea,PNG,2023-10-07,2023-10-07,-5.5997,146.1315
+EQ,1394968,Earthquake in Papua New Guinea,Orange,Papua New Guinea,PNG,2023-10-07,2023-10-07,-5.5066,146.1982
+EQ,1395488,Earthquake in Afghanistan,Red,Afghanistan,AFG,2023-10-11,2023-10-11,34.5798,62.0717
+EQ,1396085,Earthquake in Afghanistan,Red,Afghanistan,AFG,2023-10-15,2023-10-15,34.6094,62.1115
+EQ,1396086,Earthquake in Afghanistan,Orange,Afghanistan,AFG,2023-10-15,2023-10-15,34.5926,62.1483
+TC,1001024,Tropical Cyclone NORMA-23,Red,Mexico,MEX,2023-10-17,2023-10-23,24.9,-107.7
+EQ,1396768,Earthquake in Philippines,Orange,Philippines,PHL,2023-10-19,2023-10-19,7.4507,126.3499
+TC,1001027,Tropical Cyclone LOLA-23,Red,"Vanuatu, Solomon Islands",VUT,2023-10-21,2023-10-26,-17.5,165.6
+TC,1001028,Tropical Cyclone OTIS-23,Red,Mexico,MEX,2023-10-22,2023-10-25,19.1,-100.8
+FL,1102288,Flood in Kenya,Orange,Kenya,KEN,2023-10-23,2023-12-06,1.442,38.4314
+TC,1001029,Tropical Cyclone HAMOON-23,Red,"Bangladesh, India, Myanmar",BGD,2023-10-23,2023-10-24,21.6,92.1
+FL,1102291,Flood in Bangladesh,Orange,Bangladesh,BGD,2023-10-24,2023-10-26,21.1766,92.0035
+FL,1102308,Flood in Ethiopia,Orange,Ethiopia,ETH,2023-11-01,2023-12-06,7.263,43.5361
+EQ,1398938,Earthquake in Nepal,Red,Nepal,NPL,2023-11-03,2023-11-03,28.8482,82.1874
+WF,1018546,Forest fires in Bolivia,Red,Bolivia,BOL,2023-11-05,2023-11-27,-14.7754,-61.9568
+TC,1001034,Tropical Cyclone MIDHILI-23,Orange,"India, Bangladesh",BGD,2023-11-16,2023-11-17,23.2,91.2
+EQ,1401173,Earthquake in Myanmar,Orange,Myanmar,MMR,2023-11-17,2023-11-17,21.226,99.333
+EQ,1401224,Earthquake in Philippines,Orange,Philippines,PHL,2023-11-17,2023-11-17,5.5872,125.051
+EQ,1403417,Earthquake in Philippines,Orange,Philippines,PHL,2023-12-02,2023-12-02,8.5266,126.4487
+TC,1001037,Tropical Cyclone MICHAUNG-23,Orange,India,IND,2023-12-03,2023-12-04,14.3,80.1
+EQ,1406601,Earthquake in China,Red,China,CHN,2023-12-18,2023-12-18,35.7432,102.8272
+FL,1102407,Flood in Germany,Orange,Germany,DEU,2023-12-18,2024-01-03,52.8399,9.076
+FL,1102408,Flood in France,Orange,France,FRA,2023-12-30,2024-01-03,47.2186,-1.5541
+EQ,1408627,Earthquake in Japan,Orange,Japan,JPN,2024-01-01,2024-01-01,37.4976,137.2416
+TC,1001041,Tropical Cyclone BELAL-24,Orange,"Miscellaneous (French) Indian Ocean Islands, Mauritius, Madagascar",REU,2024-01-12,2024-01-19,-23.6,64.48
+EQ,1411622,Earthquake in China,Orange,China,CHN,2024-01-22,2024-01-22,41.2689,78.649
+WF,1019173,Forest fires in Chile,Red,Chile,CHL,2024-02-02,2024-02-05,-33.1353,-71.5035
+FL,1102458,Flood in Indonesia,Orange,Indonesia,IDN,2024-02-03,2024-06-12,-4.491,136.5084
+EQ,1414701,Earthquake in Philippines,Orange,Philippines,PHL,2024-02-10,2024-02-10,8.6991,125.5444
+EQ,1414718,Earthquake in Philippines,Orange,Philippines,PHL,2024-02-10,2024-02-10,8.7286,125.7102
+WF,1019285,Forest fires in United States,Orange,United States,USA,2024-02-27,2024-02-28,35.9437,-100.9411
+TC,1001053,Tropical Cyclone FILIPO-24,Orange,"Mozambique, South Africa, Eswatini, Zimbabwe, Malawi",MOZ,2024-03-03,2024-03-14,-33.09,41.87
+FL,1102544,Flood in Burundi,Orange,Burundi,BDI,2024-03-17,2024-05-03,-2.9667,29.1944
+EQ,1420595,Earthquake in Indonesia,Orange,Indonesia,IDN,2024-03-22,2024-03-22,-5.8668,112.3622
+EQ,1420849,Earthquake in Papua New Guinea,Red,Papua New Guinea,PNG,2024-03-23,2024-03-23,-4.1388,143.1594
+TC,1001057,Tropical Cyclone GAMANE-24,Orange,Madagascar,MDG,2024-03-25,2024-03-28,-13.83,48.09
+FL,1102548,Flood in Kazakhstan,Orange,Kazakhstan,KAZ,2024-03-28,2024-04-10,47.6606,50.8062
+FL,1102555,Flood in Tanzania,Orange,Tanzania,TZA,2024-03-28,2024-04-28,-6.8161,39.2804
+EQ,1422322,Earthquake in Taiwan,Orange,Taiwan,TWN,2024-04-02,2024-04-02,23.819,121.5616
+FL,1102604,Flood in Kenya,Orange,Kenya,KEN,2024-04-12,2024-05-06,-1.2833,36.8172
+WF,1019635,Forest fires in Guatemala,Red,Guatemala,GTM,2024-04-20,2024-04-28,17.1185,-90.988
+FL,1102592,Flood in Brazil,Orange,Brazil,BRA,2024-04-23,2024-05-17,-8.1356,-35.8566
+FL,1102637,Flood in Ethiopia,Orange,Ethiopia,ETH,2024-04-29,2024-05-01,8.9902,35.824
+TC,1001060,Tropical Cyclone HIDAYA-24,Orange,"Tanzania, Seychelles, Comoros",COM,2024-05-01,2024-05-04,-7.54,39.47
+FL,1102616,Flood in Afghanistan,Orange,Afghanistan,AFG,2024-05-09,2024-05-25,35.9262,64.6238
+WF,1019735,Forest fires in Guatemala,Orange,Guatemala,GTM,2024-05-12,2024-05-28,15.6438,-89.4404
+TC,1001064,Tropical Cyclone REMAL-24,Orange,"Bangladesh, India, Bhutan",BGD,2024-05-25,2024-05-26,21.7,88.4
+FL,1102678,Flood in India,Orange,India,IND,2024-06-10,2024-09-16,27.1303,80.8597
+WF,1019828,Forest fires in Cyprus,Orange,Cyprus,CYP,2024-06-11,2024-06-11,34.8955,32.5263
+TC,1001066,Tropical Cyclone ALBERTO-24,Orange,"Guatemala, Mexico, United States, Belize",GTM,2024-06-17,2024-06-20,22.3,-102.0
+EQ,1435013,Earthquake in Peru,Orange,Peru,PER,2024-06-28,2024-06-28,-15.8106,-74.4447
+TC,1001067,Tropical Cyclone BERYL-24,Red,"Haiti, Grenada, Jamaica, Trinidad and Tobago, Saint Vincent and the Grenadines, Mexico, Belize, United States",JAM,2024-06-28,2024-07-09,33.9,-93.7
+WF,1020946,"Forest fires in Bolivia, Brazil",Orange,"Bolivia, Brazil",BOL,2024-07-01,2024-08-08,-16.98,-59.038
+EQ,1437973,Earthquake in Chile,Orange,Chile,CHL,2024-07-19,2024-07-19,-23.0467,-67.7818
+TC,1001072,Tropical Cyclone GAEMI-24,Red,"Japan, Taiwan, China, Philippines",CHN,2024-07-19,2024-07-25,25.6,119.4
+WF,1020780,Forest fires in Bolivia,Orange,Bolivia,BOL,2024-07-21,2024-08-07,-12.6317,-65.4766
+EQ,1440170,Earthquake in Philippines,Orange,Philippines,PHL,2024-08-02,2024-08-02,8.1933,126.6
+FL,1102815,Flood in Sudan,Orange,Sudan,SDN,2024-08-03,2024-08-05,8.7912,33.8203
+WF,1021078,Forest fires in Greece,Red,Greece,GRC,2024-08-11,2024-08-13,38.1512,23.926
+WF,1021196,Forest fires in Albania,Orange,Albania,ALB,2024-08-11,2024-08-12,39.9272,20.1053
+TC,1001082,Tropical Cyclone AMPIL-24,Red,Japan,JPN,2024-08-12,2024-08-18,40.5,155.3
+WF,1021445,Forest fires in Portugal,Orange,Portugal,PRT,2024-08-14,2024-08-19,32.7285,-17.019
+EQ,1442254,Earthquake in Russia,Orange,Russia,RUS,2024-08-17,2024-08-17,52.9242,160.1413
+WF,1021647,Forest fires in Brazil,Orange,Brazil,BRA,2024-08-21,2024-08-25,-21.0944,-48.1351
+TC,1001089,Tropical Cyclone ASNA-24,Orange,"Pakistan, India",IND,2024-08-30,2024-09-01,22.1,61.8
+FL,1102960,Flood in Chad,Orange,Chad,TCD,2024-09-01,2024-10-17,13.5821,14.3788
+TC,1001090,Tropical Cyclone YAGI-24,Red,"China, Viet Nam, Philippines",VNM,2024-09-01,2024-09-07,21.0,106.9
+TC,1001093,Tropical Cyclone BEBINCA-24,Orange,"China, Japan, Guam, Northern Mariana Islands",CHN,2024-09-10,2024-09-16,30.9,121.6
+FL,1102899,"Flood in Austria, Czech Republic, Germany, Poland, Romania, Slovakia",Orange,"Austria, Czech Republic, Germany, Poland, Romania, Slovakia",AUT,2024-09-12,2024-09-18,49.8591,16.9561
+WF,1022252,Forest fires in Portugal,Orange,Portugal,PRT,2024-09-14,2024-09-19,40.8813,-8.015
+WF,1022227,Forest fires in Portugal,Orange,Portugal,PRT,2024-09-15,2024-09-19,40.6978,-8.4131
+TC,1001100,Tropical Cyclone JOHN-24,Orange,Mexico,MEX,2024-09-22,2024-09-27,18.5,-103.5
+TC,1001101,Tropical Cyclone HELENE-24,Red,"United States, Mexico, Belize",USA,2024-09-23,2024-09-27,37.5,-85.5
+FL,1102923,Flood in Nepal,Orange,Nepal,NPL,2024-09-26,2024-09-28,28.378,84.0
+TC,1001105,Tropical Cyclone KRATHON-24,Orange,"China, Philippines, Taiwan",PHL,2024-09-27,2024-10-03,23.0,120.9
+WF,1022468,Forest fires in Greece,Orange,Greece,GRC,2024-09-29,2024-10-02,38.0817,22.4732
+FL,1102933,Flood in Bosnia  and  Herzegovina,Orange,Bosnia & Herzegovina,BIH,2024-10-03,2024-10-05,45.118,17.0022
+TC,1001111,Tropical Cyclone MILTON-24,Orange,"Mexico, United States",USA,2024-10-05,2024-10-10,29.5,-76.3
+VO,1000099,Eruption  Lewotobi,Orange,Indonesia,IDN,2024-10-14,2024-11-13,-8.542,122.775
+EQ,1449585,Earthquake in Türkiye,Orange,Türkiye,TUR,2024-10-16,2024-10-16,38.3086,38.8261
+TC,1001113,Tropical Cyclone NADINE-24,Orange,"Guatemala, Mexico, Belize, Honduras, Nicaragua",GTM,2024-10-18,2024-10-20,16.5,-93.0
+TC,1001114,Tropical Cyclone OSCAR-24,Orange,"Turks and Caicos Islands, Bahamas, Cuba, United States",TCA,2024-10-19,2024-10-22,23.0,-74.0
+FL,1102974,Flood in India,Red,India,IND,2024-10-20,2024-10-26,20.5431,84.6897
+TC,1001115,Tropical Cyclone TRAMI-24,Orange,"Viet Nam, China, Philippines, Cambodia, Laos, Taiwan",KHM,2024-10-20,2024-10-28,16.4,108.7
+TC,1001117,Tropical Cyclone DANA-24,Red,India,IND,2024-10-23,2024-10-25,20.8,86.9
+TC,1001118,Tropical Cyclone KONG-REY-24,Red,"Philippines, Taiwan, China, Japan",CHN,2024-10-25,2024-11-01,32.2,126.1
+FL,1102983,Flood in Spain,Orange,Spain,ESP,2024-10-27,2024-11-04,39.4178,-2.6232
+TC,1001121,Tropical Cyclone YINXING-24,Red,"Philippines, Viet Nam",PHL,2024-11-03,2024-11-12,14.0,108.6
+TC,1001122,Tropical Cyclone RAFAEL-24,Orange,"Cuba, Jamaica",CUB,2024-11-03,2024-11-10,26.1,-91.3
+FL,1102998,Flood in Philippines,Orange,Philippines,PHL,2024-11-07,2024-11-12,12.7503,122.7312
+TC,1001124,Tropical Cyclone MAN-YI-24,Red,"Philippines, China, Guam",PHL,2024-11-09,2024-11-19,18.1,112.1
+TC,1001125,Tropical Cyclone TORAJI-24,Orange,"Philippines, China",PHL,2024-11-09,2024-11-14,21.0,114.0
+TC,1001126,Tropical Cyclone USAGI-24,Red,"Philippines, Taiwan",PHL,2024-11-11,2024-11-16,22.2,120.6
+TC,1001130,Tropical Cyclone FENGAL-24,Orange,India,IND,2024-11-29,2024-12-01,12.1,79.9
+TC,1001131,Tropical Cyclone CHIDO-25,Red,"Mozambique, Miscellaneous (French) Indian Ocean Islands, Madagascar, Comoros, Mayotte",MOZ,2024-12-09,2024-12-16,-16.55,33.77
+VO,1000104,Eruption  Kanlaon,Orange,Philippines,PHL,2024-12-09,2024-12-28,10.412,123.132
+EQ,1458084,Earthquake in Vanuatu,Red,Vanuatu,VUT,2024-12-17,2024-12-17,-17.6859,168.0338
+EQ,1460546,Earthquake in Ethiopia,Orange,Ethiopia,ETH,2025-01-03,2025-01-03,9.2986,40.4246
+EQ,1460587,Earthquake in Ethiopia,Orange,Ethiopia,ETH,2025-01-04,2025-01-04,9.4796,40.1535
+VO,1000105,Eruption  Fentale,Orange,Ethiopia,ETH,2025-01-04,2025-01-04,9.35,40.13
+EQ,1461014,Earthquake in China,Red,China,CHN,2025-01-07,2025-01-07,28.639,87.3608
+WF,1023255,Forest fires in United States,Orange,United States,USA,2025-01-07,2025-01-12,34.0804,-118.5698
+TC,1001135,Tropical Cyclone DIKELEDI-25,Orange,"Madagascar, Mozambique, Comoros",MDG,2025-01-08,2025-01-17,-34.61,58.47
+WF,1023277,Forest fires in United States,Orange,United States,USA,2025-01-08,2025-01-12,34.2083,-118.0901
+EQ,1461615,Earthquake in Ethiopia,Orange,Ethiopia,ETH,2025-01-10,2025-01-10,8.8947,39.914
+EQ,1461707,Earthquake in Ethiopia,Orange,Ethiopia,ETH,2025-01-11,2025-01-11,9.2627,40.1665
+VO,1000106,Eruption  Ibu,Orange,Indonesia,IDN,2025-01-14,2025-01-14,1.488,127.63
+VO,1000108,Eruption  Lewotobi,Orange,Indonesia,IDN,2025-02-13,2025-03-24,-8.542,122.775
+EQ,1468332,Earthquake in Ethiopia,Orange,Ethiopia,ETH,2025-02-14,2025-02-14,8.9563,39.934
+TC,1001151,Tropical Cyclone GARANCE-25,Red,La Reunion,REU,2025-02-25,2025-03-02,-32.41,56.82
+TC,1001152,Tropical Cyclone HONDE-25,Orange,Madagascar,MDG,2025-02-25,2025-03-05,-32.49,49.04
+TC,1001154,Tropical Cyclone JUDE-25,Red,"Mozambique, Madagascar",MOZ,2025-03-08,2025-03-16,-26.04,51.93
+VO,1000109,Eruption  Fuego,Orange,Guatemala,GTM,2025-03-10,2025-03-10,14.473,-90.88
+EQ,1472646,Earthquake in Ethiopia,Orange,Ethiopia,ETH,2025-03-16,2025-03-16,9.3942,40.2111
+EQ,1474477,Earthquake in Myanmar,Red,Myanmar,MMR,2025-03-28,2025-03-28,22.0128,95.9216
+EQ,1474479,Earthquake in Myanmar,Red,Myanmar,MMR,2025-03-28,2025-03-28,21.7073,95.9692
+FL,1103210,Flood in Democratic Republic of Congo,Orange,Democratic Republic of Congo,COD,2025-03-28,2025-04-17,-5.901,29.1779
+VO,1000112,Eruption  Kanlaon,Orange,Philippines,PHL,2025-04-07,2025-04-29,10.412,123.132
+EQ,1477002,Earthquake in Myanmar,Red,Myanmar,MMR,2025-04-13,2025-04-13,21.1538,96.0055
+FL,1103218,Flood in Bolivia,Orange,Bolivia,BOL,2025-04-16,2025-05-06,-16.5064,-68.108
+EQ,1478512,Earthquake in Türkiye,Orange,Türkiye,TUR,2025-04-23,2025-04-23,40.8395,28.142
+EQ,1478853,Earthquake in Ecuador,Orange,Ecuador,ECU,2025-04-25,2025-04-25,1.1049,-79.5345
+VO,1000113,Eruption  Bulusan,Orange,Philippines,PHL,2025-04-29,2025-04-29,12.769,124.056
+FL,1103255,Flood in Democratic Republic of Congo,Orange,Democratic Republic of Congo,COD,2025-05-01,2025-05-14,-3.2653,27.8706
+EQ,1481374,Earthquake in China,Red,China,CHN,2025-05-11,2025-05-11,29.0353,87.6347
+FL,1103277,Flood in China,Orange,China,CHN,2025-05-16,2025-08-18,40.7419,107.382
+EQ,1482609,Earthquake in Papua New Guinea,Orange,Papua New Guinea,PNG,2025-05-20,2025-05-20,-3.7535,144.8032
+FL,1103303,Flood in Nigeria,Orange,Nigeria,NGA,2025-05-28,2025-05-30,9.2957,5.0544
+EQ,1485124,Earthquake in Colombia,Orange,Colombia,COL,2025-06-08,2025-06-08,4.5125,-73.1444
+FL,1103323,Flood in South Africa,Orange,South Africa,ZAF,2025-06-09,2025-06-14,-31.5891,28.7891
+TC,1001166,Tropical Cyclone WUTIP-25,Orange,"China, Viet Nam",CHN,2025-06-10,2025-06-14,21.2,109.8
+FL,1103329,Flood in Democratic Republic of Congo,Orange,Democratic Republic of Congo,COD,2025-06-13,2025-06-18,-0.7861,18.0295
+FL,1103339,Flood in United States,Orange,United States,USA,2025-06-15,2025-09-21,34.8986,-117.0244
+TC,1001168,Tropical Cyclone ERICK-25,Red,Mexico,MEX,2025-06-16,2025-06-20,18.0,-100.8
+VO,1000117,Eruption  Lewotobi,Orange,Indonesia,IDN,2025-06-17,2025-08-01,-8.542,122.775
+WF,1024111,Forest fires in Greece,Orange,Greece,GRC,2025-06-22,2025-06-23,38.3927,26.1153
+WF,1024174,Forest fires in Greece,Orange,Greece,GRC,2025-07-02,2025-07-03,35.0379,25.864
+EQ,1489306,Earthquake in Guatemala,Orange,Guatemala,GTM,2025-07-08,2025-07-08,14.44,-90.6549
+FL,1103385,Flood in Philippines,Orange,Philippines,PHL,2025-07-12,2025-07-23,8.4861,124.6568
+FL,1103389,Flood in Pakistan,Orange,Pakistan,PAK,2025-07-14,2025-07-17,33.7128,71.2679
+FL,1103506,Flood in South Sudan,Orange,South Sudan,SSD,2025-07-15,2025-09-19,9.0,33.0
+EQ,1490667,Earthquake in Myanmar,Orange,Myanmar,MMR,2025-07-18,2025-07-18,22.6861,96.0157
+TC,1001181,Tropical Cyclone WIPHA-25,Orange,"China, Viet Nam, Philippines",CHN,2025-07-18,2025-07-22,20.3,106.2
+WF,1024313,Forest fires in Albania,Orange,Albania,ALB,2025-07-19,2025-07-26,40.25,19.5897
+TC,1001183,Tropical Cyclone CO-MAY-25,Orange,"Philippines, Japan, China",PHL,2025-07-23,2025-07-30,31.2,121.4
+FL,1103404,"Flood in Philippines, Vietnam",Orange,"Philippines, Vietnam",PHL,2025-07-24,2025-07-24,15.592,120.7397
+EQ,1492605,Earthquake in Guatemala,Orange,Guatemala,GTM,2025-07-29,2025-07-29,14.0971,-89.8506
+EQ,1492624,Earthquake in Russia,Red,Russia,RUS,2025-07-29,2025-07-29,52.5116,160.3244
+WF,1024500,Forest fires in France,Orange,France,FRA,2025-08-06,2025-08-07,43.1043,2.6819
+TC,1001194,Tropical Cyclone PODUL-25,Orange,"Taiwan, China",CHN,2025-08-07,2025-08-13,24.3,116.9
+WF,1024558,Forest fires in Spain,Orange,Spain,ESP,2025-08-08,2025-08-18,42.2381,-7.353
+EQ,1494848,Earthquake in Türkiye,Orange,Türkiye,TUR,2025-08-10,2025-08-10,39.3034,28.0648
+FL,1103461,Flood in Cape Verde,Orange,Cape Verde,CPV,2025-08-10,2025-08-12,17.0555,-25.1723
+WF,1024555,Forest fires in Montenegro,Orange,Montenegro,MNE,2025-08-10,2025-08-12,42.1799,18.9933
+WF,1024588,Forest fires in Portugal,Orange,Portugal,PRT,2025-08-10,2025-08-19,40.1947,-7.7548
+WF,1024567,Forest fires in Greece,Orange,Greece,GRC,2025-08-12,2025-08-12,38.1224,21.662
+WF,1024568,Forest fires in Greece,Orange,Greece,GRC,2025-08-12,2025-08-14,39.2657,20.892
+WF,1024571,Forest fires in Spain,Orange,Spain,ESP,2025-08-13,2025-08-20,41.9649,-7.5414
+FL,1103435,Flood in Pakistan,Orange,Pakistan,PAK,2025-08-14,2025-08-26,34.002,71.4805
+WF,1024622,Forest fires in Spain,Orange,Spain,ESP,2025-08-14,2025-08-21,42.4521,-7.0644
+WF,1024608,Forest fires in Spain,Orange,Spain,ESP,2025-08-15,2025-08-17,42.4661,-7.0428
+EQ,1496100,Earthquake in Indonesia,Red,Indonesia,IDN,2025-08-16,2025-08-16,-1.2569,120.7409
+FL,1103434,Flood in India,Orange,India,IND,2025-08-16,2025-10-09,31.3678,76.6203
+TC,1001199,Tropical Cyclone KAJIKI-25,Red,"China, Viet Nam, Laos",VNM,2025-08-22,2025-08-25,18.6,105.7
+EQ,1498339,Earthquake in Afghanistan,Red,Afghanistan,AFG,2025-08-31,2025-08-31,34.7061,70.7934
+FL,1103479,Flood in Nigeria,Orange,Nigeria,NGA,2025-08-31,2025-10-10,13.7542,5.6575
+EQ,1498907,Earthquake in Afghanistan,Red,Afghanistan,AFG,2025-09-04,2025-09-04,34.719,70.7909
+EQ,1499045,Earthquake in Afghanistan,Orange,Afghanistan,AFG,2025-09-05,2025-09-05,34.549,70.6696
+TC,1001206,Tropical Cyclone TAPAH-25,Orange,China,CHN,2025-09-06,2025-09-08,21.8,112.6
+EQ,1500178,Earthquake in India,Orange,India,IND,2025-09-14,2025-09-14,26.6066,92.1963
+FL,1103504,Flood in Yemen,Orange,Yemen,YEM,2025-09-16,2025-09-25,12.8333,44.9167
+EQ,1500811,Earthquake in Russia,Orange,Russia,RUS,2025-09-18,2025-09-18,53.1928,160.5129
+TC,1001211,Tropical Cyclone RAGASA-25,Red,"Philippines, China",CHN,2025-09-18,2025-09-24,21.8,111.1
+FL,1103514,Flood in China,Red,China,CHN,2025-09-23,2025-09-25,22.3506,114.1849
+TC,1001214,Tropical Cyclone BUALOI-25,Red,"Viet Nam, Philippines, Laos",VNM,2025-09-23,2025-09-28,18.2,106.2
+EQ,1501915,Earthquake in Venezuela,Orange,Venezuela,VEN,2025-09-24,2025-09-24,9.9222,-70.7174
+EQ,1501948,Earthquake in Venezuela,Orange,Venezuela,VEN,2025-09-25,2025-09-25,9.9272,-70.6916
+EQ,1502713,Earthquake in Philippines,Orange,Philippines,PHL,2025-09-30,2025-09-30,11.1514,124.1376
+TC,1001218,Tropical Cyclone ONE-25,Orange,India,IND,2025-10-01,2025-10-02,19.5,84.7
+TC,1001219,Tropical Cyclone MATMO-25,Red,"China, Viet Nam, Philippines",VNM,2025-10-01,2025-10-05,21.9,108.5
+FL,1103540,Flood in Nepal,Orange,Nepal,NPL,2025-10-03,2025-10-06,26.94,87.9248
+EQ,1504188,Earthquake in China,Orange,China,CHN,2025-10-09,2025-10-09,30.9113,99.92
+EQ,1504268,Earthquake in Philippines,Orange,Philippines,PHL,2025-10-10,2025-10-10,7.2649,126.7545
+EQ,1504616,Earthquake in Ethiopia,Orange,Ethiopia,ETH,2025-10-11,2025-10-11,13.7902,39.8663
+EQ,1504796,Earthquake in Philippines,Orange,Philippines,PHL,2025-10-12,2025-10-12,10.9457,123.9375
+VO,1000122,Eruption  Lewotobi,Orange,Indonesia,IDN,2025-10-14,2025-10-14,-8.542,122.775
+TC,1001229,Tropical Cyclone FENGSHEN-25,Orange,"Viet Nam, China, Cambodia, Philippines, Laos, Thailand",KHM,2025-10-18,2025-10-23,16.0,108.6
+TC,1001230,Tropical Cyclone MELISSA-25,Red,"Jamaica, Cuba, Bahamas, Bermuda, Haiti, Canada",JAM,2025-10-21,2025-10-31,39.0,-60.5
+TC,1001232,Tropical Cyclone MONTHA-25,Orange,India,IND,2025-10-26,2025-10-29,16.9,81.4
+EQ,1507329,Earthquake in Türkiye,Orange,Türkiye,TUR,2025-10-27,2025-10-27,39.1921,28.2462
+FL,1103585,Flood in Cuba,Orange,Cuba,CUB,2025-10-28,2025-10-30,20.3701,-76.4272
+TC,1001233,Tropical Cyclone KALMAEGI-25,Red,"Viet Nam, Cambodia, Philippines, Laos",KHM,2025-11-01,2025-11-06,13.6,109.1
+EQ,1508467,Earthquake in Afghanistan,Red,Afghanistan,AFG,2025-11-02,2025-11-02,36.5894,67.4843
+TC,1001234,Tropical Cyclone FUNG-WONG-25,Red,"Philippines, China, Japan",PHL,2025-11-04,2025-11-13,26.3,128.3
+FL,1103621,Flood in Thailand,Orange,Thailand,THA,2025-11-17,2025-12-01,6.3345,101.141
+FL,1103633,Flood in Indonesia,Orange,Indonesia,IDN,2025-11-17,2026-01-03,-8.7893,117.1462
+VO,1000125,Eruption  Semeru,Red,Indonesia,IDN,2025-11-19,2025-11-24,-8.108,112.922
+EQ,1511252,Earthquake in Bangladesh,Orange,Bangladesh,BGD,2025-11-21,2025-11-21,23.8079,90.6489
+TC,1001238,Tropical Cyclone DITWAH-25,Orange,"Sri Lanka, India",IND,2025-11-27,2025-11-29,10.5,80.8
+FL,1103640,Flood in Sri Lanka,Orange,Sri Lanka,LKA,2025-11-28,2025-12-05,7.2143,80.6401
+FL,1103646,"Flood in Indonesia, Malaysia, Thailand",Red,"Indonesia, Malaysia, Thailand",IDN,2025-12-03,2025-12-06,13.8284,100.5684
+FL,1103663,"Flood in Malaysia, Thailand",Orange,"Malaysia, Thailand",MYS,2025-12-12,2025-12-12,13.8284,100.5684
+FL,1103694,Flood in Mozambique,Orange,Mozambique,MOZ,2025-12-22,2026-01-26,-20.1562,34.7383
+WF,1027016,Forest fires in Chile,Orange,Chile,CHL,2026-01-17,2026-01-25,-36.7946,-72.9302
+FL,1103735,"Flood in Mozambique, South Africa, Zimbabwe",Orange,"Mozambique, South Africa, Zimbabwe",MOZ,2026-01-19,2026-01-19,-23.4735,29.3959
+TC,1001254,Tropical Cyclone FYTIA-26,Orange,Madagascar,MDG,2026-01-29,2026-02-04,-23.41,54.85
+FL,1103757,Flood in Brazil,Orange,Brazil,BRA,2026-02-03,2026-03-31,-9.0479,-70.5265
+TC,1001256,Tropical Cyclone GEZANI-26,Red,"Madagascar, Mozambique",MDG,2026-02-06,2026-02-18,-35.63,41.6
+FL,1103784,Flood in Democratic Republic of Congo,Orange,Democratic Republic of Congo,COD,2026-02-11,2026-03-05,-0.5646,28.7062
+EQ,1526507,Earthquake in Bangladesh,Orange,Bangladesh,BGD,2026-02-27,2026-02-27,22.4513,89.1394
+FL,1103798,Flood in Ethiopia,Orange,Ethiopia,ETH,2026-03-09,2026-03-11,6.1701,37.2621
+VO,1000138,Eruption  Kanlaon,Orange,Philippines,PHL,2026-03-15,2026-03-15,10.412,123.132
+FL,1103815,Flood in Afghanistan,Orange,Afghanistan,AFG,2026-03-25,2026-04-14,32.1032,63.9466
+TC,1001270,Tropical Cyclone SINLAKU-26,Red,"Northern Mariana Islands, Guam",MNP,2026-04-09,2026-04-19,28.7,156.1
+EQ,1536386,Earthquake in Japan,Orange,Japan,JPN,2026-04-20,2026-04-20,39.9532,143.0462
+VO,1000140,Eruption  Dukono,Orange,Indonesia,IDN,2026-05-08,2026-05-08,1.6992,127.8783
+EQ,1541314,Earthquake in China,Orange,China,CHN,2026-05-18,2026-05-18,24.4799,109.2073
+FL,1103933,Flood in China,Orange,China,CHN,2026-06-06,2026-07-14,35.7003,103.2791
+EQ,1544720,Earthquake in Philippines,Orange,Philippines,PHL,2026-06-07,2026-06-07,5.5918,125.0469
+EQ,1546617,Earthquake in Indonesia,Orange,Indonesia,IDN,2026-06-16,2026-06-16,-1.1312,120.2301
+EQ,1546719,Earthquake in China,Orange,China,CHN,2026-06-16,2026-06-16,37.8888,95.4028
+EQ,1548377,Earthquake in Venezuela,Red,Venezuela,VEN,2026-06-24,2026-06-24,10.453,-68.5139
+EQ,1548473,Earthquake in Venezuela,Red,Venezuela,VEN,2026-06-24,2026-06-24,10.436,-68.5277
+EQ,1548668,Earthquake in Philippines,Orange,Philippines,PHL,2026-06-26,2026-06-26,5.2392,125.1965
+TC,1001279,Tropical Cyclone BAVI-26,Red,"Guam, Northern Mariana Islands, Japan, Taiwan, China",CHN,2026-07-01,2026-07-11,28.7,120.4
+TC,1001281,Tropical Cyclone MAYSAK-26,Orange,"Viet Nam, China, Laos",VNM,2026-07-01,2026-07-04,21.6,107.9
+WF,1029260,Forest fires in Portugal,Orange,Portugal,PRT,2026-07-02,2026-07-08,40.6204,-8.2824
+WF,1029331,Forest fires in France,Orange,France,FRA,2026-07-04,2026-07-08,42.6724,2.5677
+WF,1029448,Forest fires in Spain,Orange,Spain,ESP,2026-07-09,2026-07-11,37.1805,-2.0012
+WF,1029489,Forest fires in France,Orange,France,FRA,2026-07-12,2026-07-14,48.375,2.5494
+VO,1000144,Eruption  Mayon,Orange,Philippines,PHL,2026-07-16,2026-07-16,13.257,123.685
+WF,1029540,Forest fires in Spain,Orange,Spain,ESP,2026-07-18,2026-07-25,41.1147,-3.0589
+EQ,1552752,Earthquake in Peru,Orange,Peru,PER,2026-07-19,2026-07-19,-12.1036,-75.3034
+WF,1029649,Forest fires in Tunisia,Orange,Tunisia,TUN,2026-07-21,2026-07-29,36.261,8.5428
+WF,1029628,Forest fires in France,Red,France,FRA,2026-07-22,2026-08-01,44.8463,-1.0329
+WF,1029643,Forest fires in Spain,Orange,Spain,ESP,2026-07-22,2026-07-30,40.3594,-4.5405
+TC,1001294,Tropical Cyclone NOUL-26,Orange,"China, Philippines",CHN,2026-07-23,2026-07-26,22.9,114.5
+FL,1104051,Flood in China,Red,China,CHN,2026-07-25,2026-07-31,30.8276,110.9725
+WF,1029794,Forest fires in Spain,Orange,Spain,ESP,2026-07-25,2026-07-30,39.8863,-0.2541
+TC,1001297,Tropical Cyclone DOLPHIN-26,Orange,"Marshall Islands, Japan, China",MHL,2026-07-27,2026-08-09,27.9,120.6
+EQ,1554510,Earthquake in China,Orange,China,CHN,2026-07-28,2026-07-28,35.3685,99.5198
+EQ,1554552,Earthquake in Japan,Orange,Japan,JPN,2026-07-28,2026-07-28,32.6817,130.7217
+WF,1029958,Forest fires in Greece,Orange,Greece,GRC,2026-07-30,2026-08-01,35.1684,24.4625
+FL,1104081,Flood in China,Orange,China,CHN,2026-07-31,2026-09-27,31.2958,108.4812
+WF,1029987,Forest fires in Greece,Orange,Greece,GRC,2026-07-31,2026-08-05,38.122,23.2591
+EQ,1556215,Earthquake in Philippines,Orange,Philippines,PHL,2026-08-05,2026-08-05,5.1812,125.276
+WF,1030252,Forest fires in Serbia,Orange,Serbia,SRB,2026-08-05,2026-08-25,44.8678,21.1671
+FL,1104121,Flood in India,Orange,India,IND,2026-08-09,2026-10-07,11.3324,78.6099
+EQ,1557236,Earthquake in Colombia,Red,Colombia,COL,2026-08-10,2026-08-10,4.8436,-76.2422
+WF,1030410,Forest fires in Spain,Orange,Spain,ESP,2026-08-10,2026-08-17,42.4725,-0.7181
+EQ,1558059,Earthquake in Indonesia,Red,Indonesia,IDN,2026-08-14,2026-08-14,-8.3101,121.3517
+WF,1030534,Forest fires in Belgium,Orange,Belgium,BEL,2026-08-14,2026-08-17,50.5262,6.0772
+TC,1001305,Tropical Cyclone SAUDEL-26,Orange,"Japan, China, Northern Mariana Islands",CHN,2026-08-18,2026-09-03,23.8,117.4
+FL,1104123,Flood in China,Orange,China,CHN,2026-08-22,2026-08-26,25.0767,117.0123
+FL,1104124,Flood in Nepal,Red,Nepal,NPL,2026-08-26,2026-09-01,27.2953,85.3649
+EQ,1562260,Earthquake in China,Orange,China,CHN,2026-08-28,2026-08-28,29.2752,105.229
+VO,1000148,Eruption  Krakatau,Orange,Indonesia,IDN,2026-09-04,2026-09-05,-6.1009,105.4233
+TC,1001325,Tropical Cyclone POLO-26,Red,Mexico,,2026-09-21,2026-09-30,30.5,-108.0
+TC,1001326,Tropical Cyclone ONE-26,Orange,India,IND,2026-09-22,2026-09-24,18.1,83.7
+TC,1001334,Tropical Cyclone ISAIAS-26,Orange,United States,USA,2026-10-06,2026-10-11,37.5,-84.0
+TC,1001335,Tropical Cyclone SIMON-26,Orange,México,MEX,2026-10-07,2026-10-16,21.5,-110.3
+EQ,1570077,Earthquake in Vanuatu,Orange,Vanuatu,VUT,2026-10-08,2026-10-08,-15.5411,168.1889
+VO,1000151,Eruption  Taal,Orange,Philippines,PHL,2026-10-08,2026-10-08,14.0106,120.9975
+EQ,1570339,Earthquake in Panama,Orange,Panama,PAN,2026-10-09,2026-10-09,7.5868,-80.769
+VO,1000152,Eruption  Kanlaon,Orange,Philippines,PHL,2026-10-10,2026-10-10,10.412,123.132
+TC,1001338,Tropical Cyclone CHAMPI-26,Red,"Philippines, Guam, Northern Mariana Islands, Japan, China, South Korea",GUM,2026-10-14,2026-10-25,31.2,127.4
+EQ,1573141,Earthquake in China,Orange,China,CHN,2026-10-22,2026-10-22,32.3805,93.7797
+TC,1001345,Tropical Cyclone ARNAB-26,Red,India,IND,2026-10-26,2026-10-28,16.4,81.8
+TC,1001346,Tropical Cyclone MURASU-26,Red,India,IND,2026-11-01,2026-11-03,15.8,80.2

@@ -1,0 +1,13 @@
+# Dashboard (what Streamlit Community Cloud installs)
+streamlit>=1.67
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+pgmpy>=1.1
+altair>=5.4
+anthropic>=2.17
+
+# Data pipeline (data/fetch_external.py) and tests
+requests>=2.31
+xlrd>=2.0
+pytest>=8

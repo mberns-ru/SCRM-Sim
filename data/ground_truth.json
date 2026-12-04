@@ -1,0 +1,374 @@
+{
+  "description": "True parameters used to generate the synthetic data. For validation only.",
+  "seed": 20261202,
+  "cpts_p_yes": {
+    "supply_disruption": {
+      "geopolitical_risk=low,natural_hazard=no,financial_stress=no,regulatory_risk=low": 0.010000000000000009,
+      "geopolitical_risk=low,natural_hazard=no,financial_stress=no,regulatory_risk=medium": 0.014950000000000019,
+      "geopolitical_risk=low,natural_hazard=no,financial_stress=no,regulatory_risk=high": 0.02980000000000005,
+      "geopolitical_risk=low,natural_hazard=no,financial_stress=yes,regulatory_risk=low": 0.0595,
+      "geopolitical_risk=low,natural_hazard=no,financial_stress=yes,regulatory_risk=medium": 0.06420250000000005,
+      "geopolitical_risk=low,natural_hazard=no,financial_stress=yes,regulatory_risk=high": 0.0783100000000001,
+      "geopolitical_risk=low,natural_hazard=yes,financial_stress=no,regulatory_risk=low": 0.12880000000000003,
+      "geopolitical_risk=low,natural_hazard=yes,financial_stress=no,regulatory_risk=medium": 0.13315600000000005,
+      "geopolitical_risk=low,natural_hazard=yes,financial_stress=no,regulatory_risk=high": 0.14622400000000002,
+      "geopolitical_risk=low,natural_hazard=yes,financial_stress=yes,regulatory_risk=low": 0.17236000000000007,
+      "geopolitical_risk=low,natural_hazard=yes,financial_stress=yes,regulatory_risk=medium": 0.17649820000000005,
+      "geopolitical_risk=low,natural_hazard=yes,financial_stress=yes,regulatory_risk=high": 0.1889128000000001,
+      "geopolitical_risk=medium,natural_hazard=no,financial_stress=no,regulatory_risk=low": 0.02485000000000004,
+      "geopolitical_risk=medium,natural_hazard=no,financial_stress=no,regulatory_risk=medium": 0.029725749999999995,
+      "geopolitical_risk=medium,natural_hazard=no,financial_stress=no,regulatory_risk=high": 0.04435300000000009,
+      "geopolitical_risk=medium,natural_hazard=no,financial_stress=yes,regulatory_risk=low": 0.07360750000000005,
+      "geopolitical_risk=medium,natural_hazard=no,financial_stress=yes,regulatory_risk=medium": 0.07823946250000002,
+      "geopolitical_risk=medium,natural_hazard=no,financial_stress=yes,regulatory_risk=high": 0.09213535000000017,
+      "geopolitical_risk=medium,natural_hazard=yes,financial_stress=no,regulatory_risk=low": 0.141868,
+      "geopolitical_risk=medium,natural_hazard=yes,financial_stress=no,regulatory_risk=medium": 0.14615866,
+      "geopolitical_risk=medium,natural_hazard=yes,financial_stress=no,regulatory_risk=high": 0.1590306400000001,
+      "geopolitical_risk=medium,natural_hazard=yes,financial_stress=yes,regulatory_risk=low": 0.1847746,
+      "geopolitical_risk=medium,natural_hazard=yes,financial_stress=yes,regulatory_risk=medium": 0.18885072700000005,
+      "geopolitical_risk=medium,natural_hazard=yes,financial_stress=yes,regulatory_risk=high": 0.20107910800000017,
+      "geopolitical_risk=high,natural_hazard=no,financial_stress=no,regulatory_risk=low": 0.06940000000000002,
+      "geopolitical_risk=high,natural_hazard=no,financial_stress=no,regulatory_risk=medium": 0.07405300000000004,
+      "geopolitical_risk=high,natural_hazard=no,financial_stress=no,regulatory_risk=high": 0.08801199999999998,
+      "geopolitical_risk=high,natural_hazard=no,financial_stress=yes,regulatory_risk=low": 0.11593000000000009,
+      "geopolitical_risk=high,natural_hazard=no,financial_stress=yes,regulatory_risk=medium": 0.12035035000000005,
+      "geopolitical_risk=high,natural_hazard=no,financial_stress=yes,regulatory_risk=high": 0.13361140000000005,
+      "geopolitical_risk=high,natural_hazard=yes,financial_stress=no,regulatory_risk=low": 0.181072,
+      "geopolitical_risk=high,natural_hazard=yes,financial_stress=no,regulatory_risk=medium": 0.18516664000000005,
+      "geopolitical_risk=high,natural_hazard=yes,financial_stress=no,regulatory_risk=high": 0.19745055999999994,
+      "geopolitical_risk=high,natural_hazard=yes,financial_stress=yes,regulatory_risk=low": 0.22201840000000006,
+      "geopolitical_risk=high,natural_hazard=yes,financial_stress=yes,regulatory_risk=medium": 0.22590830800000006,
+      "geopolitical_risk=high,natural_hazard=yes,financial_stress=yes,regulatory_risk=high": 0.23757803199999994
+    },
+    "quality_failure": {
+      "quality_audit=pass,capacity_util=normal,regulatory_risk=low": 0.010000000000000009,
+      "quality_audit=pass,capacity_util=normal,regulatory_risk=medium": 0.02980000000000005,
+      "quality_audit=pass,capacity_util=normal,regulatory_risk=high": 0.06940000000000002,
+      "quality_audit=pass,capacity_util=high,regulatory_risk=low": 0.0595,
+      "quality_audit=pass,capacity_util=high,regulatory_risk=medium": 0.0783100000000001,
+      "quality_audit=pass,capacity_util=high,regulatory_risk=high": 0.11593000000000009,
+      "quality_audit=marginal,capacity_util=normal,regulatory_risk=low": 0.04960000000000009,
+      "quality_audit=marginal,capacity_util=normal,regulatory_risk=medium": 0.06860800000000011,
+      "quality_audit=marginal,capacity_util=normal,regulatory_risk=high": 0.10662400000000016,
+      "quality_audit=marginal,capacity_util=high,regulatory_risk=low": 0.0971200000000001,
+      "quality_audit=marginal,capacity_util=high,regulatory_risk=medium": 0.1151776000000001,
+      "quality_audit=marginal,capacity_util=high,regulatory_risk=high": 0.15129280000000023,
+      "quality_audit=fail,capacity_util=normal,regulatory_risk=low": 0.15849999999999997,
+      "quality_audit=fail,capacity_util=normal,regulatory_risk=medium": 0.17532999999999999,
+      "quality_audit=fail,capacity_util=normal,regulatory_risk=high": 0.20899,
+      "quality_audit=fail,capacity_util=high,regulatory_risk=low": 0.20057500000000006,
+      "quality_audit=fail,capacity_util=high,regulatory_risk=medium": 0.21656350000000002,
+      "quality_audit=fail,capacity_util=high,regulatory_risk=high": 0.24854050000000005
+    },
+    "late_short_delivery": {
+      "supply_disruption=no,quality_failure=no,dual_sourced=no": 0.03,
+      "supply_disruption=no,quality_failure=no,dual_sourced=yes": 0.03,
+      "supply_disruption=yes,quality_failure=no,dual_sourced=no": 0.85,
+      "supply_disruption=yes,quality_failure=no,dual_sourced=yes": 0.35,
+      "supply_disruption=no,quality_failure=yes,dual_sourced=no": 0.6,
+      "supply_disruption=no,quality_failure=yes,dual_sourced=yes": 0.25,
+      "supply_disruption=yes,quality_failure=yes,dual_sourced=no": 0.95,
+      "supply_disruption=yes,quality_failure=yes,dual_sourced=yes": 0.5
+    },
+    "downstream_stockout": {
+      "late_short_delivery=no,visibility=no": 0.005,
+      "late_short_delivery=no,visibility=yes": 0.003,
+      "late_short_delivery=yes,visibility=no": 0.4,
+      "late_short_delivery=yes,visibility=yes": 0.15
+    }
+  },
+  "observed_roots": {
+    "note": "These three root nodes are observed from public data, not sampled from a parametric model. Their CPTs are the empirical frequencies in root_frequencies.",
+    "geopolitical_risk": {
+      "source_file": "data/raw/gpr_monthly.csv",
+      "source": "Caldara & Iacoviello (2022) country GPR index",
+      "supplier_column": {
+        "SUP_API_A": "GPRC_IND",
+        "SUP_INT": "GPRC_CHN",
+        "SUP_EXC": "GPRC_POL",
+        "SUP_INT_B": "GPRC_ITA",
+        "SUP_PKG": "GPRC_USA"
+      },
+      "transform": "log, then z-score against the country's own baseline window",
+      "baseline": [
+        "1985-01-01",
+        "2019-12-01"
+      ],
+      "log_transform": true,
+      "z_cutoffs_low_medium_high": [
+        1.0,
+        2.0
+      ],
+      "monthly_to_weekly": "each week takes the value of the month it starts in"
+    },
+    "natural_hazard": {
+      "source_file": "data/raw/gdacs_events.csv",
+      "source": "GDACS Orange/Red alerts",
+      "event_types": [
+        "EQ",
+        "TC",
+        "FL",
+        "VO",
+        "WF"
+      ],
+      "alert_levels": [
+        "Orange",
+        "Red"
+      ],
+      "radius_km": {
+        "EQ": 600,
+        "TC": 700,
+        "FL": 400,
+        "VO": 200,
+        "WF": 200
+      },
+      "rule": "yes if a qualifying event's active dates overlap the week and its GDACS point is within the type's radius of the supplier's city (haversine)"
+    },
+    "regulatory_risk": {
+      "source_file": "data/raw/fda_import_alert_66_40.csv",
+      "source": "FDA Import Alert 66-40 Red List (drug GMP failures), live page plus Wayback Machine snapshots",
+      "supplier_country": {
+        "SUP_API_A": "IND",
+        "SUP_INT": "CHN",
+        "SUP_EXC": "POL",
+        "SUP_INT_B": "ITA",
+        "SUP_PKG": "USA"
+      },
+      "rule": "count of the country's firms listed in the window before the week starts",
+      "window_days": 365,
+      "count_cutoffs_low_medium_high": [
+        3,
+        10
+      ]
+    }
+  },
+  "synthetic_drivers": {
+    "financial_stress": {
+      "model": "two-state weekly Markov chain per supplier, started from its stationary mix",
+      "states": [
+        "no",
+        "yes"
+      ],
+      "by_supplier": {
+        "SUP_API_A": {
+          "p_enter": 0.01,
+          "p_exit": 0.05
+        },
+        "SUP_INT": {
+          "p_enter": 0.015,
+          "p_exit": 0.04
+        },
+        "SUP_EXC": {
+          "p_enter": 0.005,
+          "p_exit": 0.08
+        },
+        "SUP_PKG": {
+          "p_enter": 0.005,
+          "p_exit": 0.08
+        },
+        "SUP_INT_B": {
+          "p_enter": 0.008,
+          "p_exit": 0.06
+        }
+      }
+    },
+    "capacity_util": {
+      "model": "two-state weekly Markov chain, same for every supplier, started from its stationary mix",
+      "states": [
+        "normal",
+        "high"
+      ],
+      "p_enter": 0.04,
+      "p_exit": 0.15
+    },
+    "quality_audit": {
+      "model": "redrawn every quarter (13 weeks), independent of the previous result",
+      "weeks_per_draw": 13,
+      "p_by_supplier": {
+        "SUP_API_A": {
+          "pass": 0.7,
+          "marginal": 0.22,
+          "fail": 0.08
+        },
+        "SUP_INT": {
+          "pass": 0.55,
+          "marginal": 0.3,
+          "fail": 0.15
+        },
+        "SUP_EXC": {
+          "pass": 0.85,
+          "marginal": 0.12,
+          "fail": 0.03
+        },
+        "SUP_PKG": {
+          "pass": 0.9,
+          "marginal": 0.08,
+          "fail": 0.02
+        },
+        "SUP_INT_B": {
+          "pass": 0.8,
+          "marginal": 0.15,
+          "fail": 0.05
+        }
+      }
+    },
+    "dual_sourced": {
+      "SUP_API_A": false,
+      "SUP_INT": false,
+      "SUP_EXC": true,
+      "SUP_PKG": true,
+      "SUP_INT_B": true
+    },
+    "visibility_from_week": {
+      "SUP_API_A": 130,
+      "SUP_INT": null,
+      "SUP_EXC": 0,
+      "SUP_PKG": 0,
+      "SUP_INT_B": 78
+    }
+  },
+  "noisy_or_triggers": {
+    "supply_disruption": {
+      "leak": 0.01,
+      "geopolitical_risk": {
+        "low": 0.0,
+        "medium": 0.015,
+        "high": 0.06
+      },
+      "natural_hazard": {
+        "no": 0.0,
+        "yes": 0.12
+      },
+      "financial_stress": {
+        "no": 0.0,
+        "yes": 0.05
+      },
+      "regulatory_risk": {
+        "low": 0.0,
+        "medium": 0.005,
+        "high": 0.02
+      }
+    },
+    "quality_failure": {
+      "leak": 0.01,
+      "quality_audit": {
+        "pass": 0.0,
+        "marginal": 0.04,
+        "fail": 0.15
+      },
+      "capacity_util": {
+        "normal": 0.0,
+        "high": 0.05
+      },
+      "regulatory_risk": {
+        "low": 0.0,
+        "medium": 0.02,
+        "high": 0.06
+      }
+    }
+  },
+  "root_frequencies": {
+    "geopolitical_risk": {
+      "low": 0.4162,
+      "medium": 0.4092,
+      "high": 0.1746
+    },
+    "natural_hazard": {
+      "no": 0.9762,
+      "yes": 0.0238
+    },
+    "regulatory_risk": {
+      "low": 0.6415,
+      "medium": 0.21,
+      "high": 0.1485
+    },
+    "financial_stress": {
+      "no": 0.8485,
+      "yes": 0.1515
+    },
+    "quality_audit": {
+      "pass": 0.69,
+      "marginal": 0.23,
+      "fail": 0.08
+    },
+    "capacity_util": {
+      "normal": 0.7923,
+      "high": 0.2077
+    },
+    "dual_sourced": {
+      "yes": 0.6,
+      "no": 0.4
+    },
+    "visibility": {
+      "yes": 0.64,
+      "no": 0.36
+    }
+  },
+  "disruption_duration": {
+    "distribution": "lognormal",
+    "median_wk_by_cause": {
+      "geopolitical": 6.0,
+      "natural_hazard": 3.0,
+      "financial": 8.0,
+      "regulatory": 10.0,
+      "other": 2.0
+    },
+    "sigma": 0.5,
+    "visibility_multiplier": 0.6
+  },
+  "lead_time_wk": {
+    "SUP_API_A->MFG_API": {
+      "mean": 6.0,
+      "sd": 1.5
+    },
+    "SUP_INT_B->MFG_API": {
+      "mean": 2.0,
+      "sd": 0.5
+    },
+    "SUP_INT->MFG_API": {
+      "mean": 7.0,
+      "sd": 1.8
+    },
+    "SUP_EXC->MFG_DP": {
+      "mean": 2.0,
+      "sd": 0.5
+    },
+    "SUP_PKG->MFG_PKG": {
+      "mean": 1.5,
+      "sd": 0.4
+    },
+    "MFG_API->MFG_DP": {
+      "mean": 1.0,
+      "sd": 0.2
+    },
+    "MFG_DP->MFG_PKG": {
+      "mean": 1.0,
+      "sd": 0.2
+    },
+    "MFG_PKG->DC_USE": {
+      "mean": 1.0,
+      "sd": 0.2
+    },
+    "MFG_PKG->DC_USW": {
+      "mean": 1.0,
+      "sd": 0.2
+    },
+    "MFG_PKG->DC_EU": {
+      "mean": 1.0,
+      "sd": 0.3
+    }
+  },
+  "demand": {
+    "base_per_week": 1000.0,
+    "trend_per_year": 0.03,
+    "season_amplitude": 0.08,
+    "cv": 0.08,
+    "spike_probability": 0.015,
+    "spike_multiplier": 1.5,
+    "dc_share": {
+      "DC_USE": 0.45,
+      "DC_USW": 0.3,
+      "DC_EU": 0.25
+    }
+  }
+}

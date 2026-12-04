@@ -1,0 +1,62 @@
+/* Styles for the D3 supply network map (assets/network_map.js), scoped by the component's shadow root. */
+
+.netmap {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  font-family: var(--st-font, "Figtree", sans-serif);
+  color: var(--st-text-color, #1d2622);
+  cursor: grab;
+  user-select: none;
+}
+.netmap:active { cursor: grabbing; }
+.netmap svg { display: block; }
+
+.country { fill: #e2ded4; }
+.border { fill: none; stroke: #ffffff; stroke-width: 0.6; vector-effect: non-scaling-stroke; }
+
+.lane-line {
+  fill: none;
+  stroke: var(--lane-color);
+  stroke-width: var(--lane-width);
+  stroke-linecap: round;
+}
+.lane.dashed .lane-line { stroke-dasharray: 5 4; }
+.lane-arrow { fill: var(--lane-color); }
+.lane-hit { fill: none; stroke: transparent; stroke-width: 12; cursor: pointer; }
+.lane:hover .lane-line { stroke-width: calc(var(--lane-width) + 1px); }
+
+.marker { stroke: #64748b; stroke-width: 1.5; cursor: pointer; }
+.node.single .marker { stroke: #b91c1c; stroke-width: 3; }
+.node.inactive { opacity: 0.5; }
+.node:hover .marker { stroke-width: 2.5; }
+.node.single:hover .marker { stroke-width: 3.5; }
+.halo { pointer-events: none; }
+
+.label {
+  font-size: 12px;
+  font-weight: 600;
+  fill: currentColor;
+  stroke: #ffffff;
+  stroke-width: 3px;
+  stroke-linejoin: round;
+  paint-order: stroke;
+  pointer-events: none;
+}
+
+.netmap-tip {
+  position: absolute;
+  max-width: 240px;
+  padding: 0.45rem 0.6rem;
+  background: #ffffff;
+  border: 1px solid #e3e0d9;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 14px rgba(29, 38, 34, 0.12);
+  font-size: 12.5px;
+  line-height: 1.4;
+  white-space: pre-line;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 120ms;
+}
+.netmap-tip::first-line { font-weight: 600; }

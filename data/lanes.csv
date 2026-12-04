@@ -1,0 +1,11 @@
+from_node,to_node,mode,lead_time_mean_wk,lead_time_sd_wk
+SUP_API_A,MFG_API,ocean,6.0,1.5
+SUP_INT_B,MFG_API,road,2.0,0.5
+SUP_INT,MFG_API,ocean,7.0,1.8
+SUP_EXC,MFG_DP,road,2.0,0.5
+SUP_PKG,MFG_PKG,road,1.5,0.4
+MFG_API,MFG_DP,air,1.0,0.2
+MFG_DP,MFG_PKG,road,1.0,0.2
+MFG_PKG,DC_USE,road,1.0,0.2
+MFG_PKG,DC_USW,road,1.0,0.2
+MFG_PKG,DC_EU,air,1.0,0.3

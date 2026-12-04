@@ -1,0 +1,8 @@
+node_id,buffer,safety_stock_wk,review_period_wk,starting_inventory,unit_value_usd
+SUP_API_A,api_sm,2,1,3254,150
+SUP_INT,intermediate,2,1,3254,120
+SUP_EXC,excipient,2,1,3254,15
+SUP_PKG,packaging,2,1,3254,10
+MFG_API,api,3,1,4338,600
+MFG_DP,drug_product,2,1,3254,900
+MFG_PKG,finished_goods,4,1,5423,2500

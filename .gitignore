@@ -1,0 +1,25 @@
+# Secrets: the Anthropic API key and the chat password. Never commit these; on Streamlit Community Cloud
+# paste them into the app's Settings -> Secrets instead.
+.streamlit/secrets.toml
+.env
+.env.*
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Claude Code project instructions (local only)
+CLAUDE.md

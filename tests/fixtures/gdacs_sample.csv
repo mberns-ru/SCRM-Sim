@@ -1,0 +1,6 @@
+eventtype,eventid,name,alertlevel,country,iso3,fromdate,todate,lat,lon
+TC,1,Cyclone near Shanghai (about 150 km),Red,China,CHN,2021-07-20,2021-07-27,32.5,121.9
+FL,2,Flood about 560 km from Shanghai (outside the 400 km flood radius),Orange,China,CHN,2021-08-02,2021-08-05,30.6,115.6
+EQ,3,Earthquake near Shanghai but only a Green alert,Green,China,CHN,2021-08-10,2021-08-10,31.5,121.0
+DR,4,Drought over Shanghai (type excluded),Red,China,CHN,2021-08-01,2021-10-31,31.2,121.5
+EQ,5,Earthquake in Chile (far away),Red,Chile,CHL,2021-07-19,2021-07-19,-33.4,-70.6

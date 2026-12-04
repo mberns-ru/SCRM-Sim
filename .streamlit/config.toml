@@ -1,0 +1,32 @@
+# Professional light theme: soft warm-gray page and sidebar, white rounded cards (see ui.STYLE),
+# one sans-serif family, deep green accent, large light-weight numbers.
+
+[theme]
+base = "light"
+primaryColor = "#1B3A2F"
+backgroundColor = "#F3F2EE"
+secondaryBackgroundColor = "#EAE8E2"
+textColor = "#1D2622"
+linkColor = "#1F7A4D"
+borderColor = "#E3E0D9"
+showWidgetBorder = true
+baseRadius = "large"
+buttonRadius = "full"
+font = "Figtree:https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap"
+headingFont = "Figtree:https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap"
+headingFontWeights = [500, 500, 500, 600, 600, 600]
+metricValueFontSize = "2.6rem"
+metricValueFontWeight = 400
+dataframeHeaderBackgroundColor = "#F3F2EE"
+# Muted blue, terracotta, lavender, ochre: checked for colorblind separation on white and cream.
+chartCategoricalColors = ["#2B7BA8", "#D46A3C", "#7E66C6", "#B08A12"]
+
+[theme.sidebar]
+backgroundColor = "#ECEAE4"
+secondaryBackgroundColor = "#FFFFFF"
+codeBackgroundColor = "#FFFFFF"
+codeTextColor = "#1D2622"
+textColor = "#1D2622"
+borderColor = "#E0DDD5"
+primaryColor = "#1B3A2F"
+linkColor = "#1F7A4D"

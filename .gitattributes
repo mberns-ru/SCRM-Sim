@@ -1,0 +1,6 @@
+# Keep LF line endings in every checkout: the data and reference generators write LF, and tests compare
+# their output with the committed files.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.pdf binary

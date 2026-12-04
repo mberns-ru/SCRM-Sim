@@ -1,0 +1,12 @@
+node_id,role,tier,region,weekly_capacity,single_source,active_baseline
+SUP_API_A,API starting-material supplier,supplier,India,1600,True,True
+SUP_INT,Key intermediate supplier,supplier,China,1600,True,True
+SUP_EXC,Excipient supplier,supplier,EU,1800,False,True
+SUP_PKG,Packaging components supplier,supplier,US,1800,False,True
+SUP_INT_B,Backup key-intermediate supplier,supplier,EU,800,False,False
+MFG_API,API manufacturing site,manufacturing,Ireland,1400,False,True
+MFG_DP,Drug product (formulation) site,manufacturing,US,1400,False,True
+MFG_PKG,Packaging site,manufacturing,US,1500,False,True
+DC_USE,"Distribution center, US East",distribution,US,,False,True
+DC_USW,"Distribution center, US West",distribution,US,,False,True
+DC_EU,"Distribution center, EU",distribution,EU,,False,True

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 150" width="120" height="150" role="img" aria-label="Pill bottle labelled Product X">
+  <!-- cap -->
+  <rect x="14" y="8" width="92" height="26" rx="8" fill="#257de0"/>
+  <rect x="14" y="26" width="92" height="8" fill="#1d5fae"/>
+  <!-- bottle -->
+  <rect x="22" y="34" width="76" height="106" rx="12" fill="#fde68a" stroke="#64748b" stroke-width="3"/>
+  <!-- label -->
+  <rect x="32" y="62" width="56" height="50" rx="4" fill="#ffffff" stroke="#64748b" stroke-width="2"/>
+  <path d="M48 76 L72 100 M72 76 L48 100" stroke="#0f172a" stroke-width="6" stroke-linecap="round"/>
+</svg>
