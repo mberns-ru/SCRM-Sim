@@ -3,7 +3,7 @@
 
 NAME = "Madeline Berns"
 DEGREES = [
-    ("M.S. Data Science", "Rutgers University (GPA 3.97)"),
+    ("M.S. Data Science", "Rutgers University"),
     ("B.S. Neuroscience", "minor in Computing and Intelligence, Georgia Tech"),
 ]
 SUMMARY = (

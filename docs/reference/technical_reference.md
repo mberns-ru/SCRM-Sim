@@ -1137,7 +1137,7 @@ change reviewed and verified in the running app.
 
 <!-- id: bio.profile · kind: bio -->
 
-Madeline Berns built the Product X supply risk dashboard. Education: M.S. Data Science, Rutgers University (GPA 3.97); B.S. Neuroscience, minor in Computing and Intelligence, Georgia Tech.
+Madeline Berns built the Product X supply risk dashboard. Education: M.S. Data Science, Rutgers University; B.S. Neuroscience, minor in Computing and Intelligence, Georgia Tech.
 Data scientist with experience across clinical data management, forecasting and applied LLMs. Most recently a Clinical Data Management intern at Capricor Therapeutics, building Python reconciliation pipelines and Streamlit dashboards for a Phase II/III trial. Previously built ARIMA/XGBoost demand forecasts as a data analyst and ML pipelines for neural recordings as a research assistant. Links: LinkedIn https://www.linkedin.com/in/mpberns/, GitHub https://github.com/mberns-ru, Portfolio https://mberns-ru.github.io.
 
 ### Madeline Berns: skills, awards and projects

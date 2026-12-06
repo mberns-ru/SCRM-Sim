@@ -52,7 +52,7 @@ with st.container():
     st.subheader(net.PRODUCT, anchor=False)
     bottle, text = st.columns([1, 7], vertical_alignment="center")
     with bottle:
-        st.image(str(ROOT / "assets" / "product_x.svg"), width=96, alt=f"Pill bottle labelled {net.PRODUCT}")
+        st.image(str(ROOT / "assets" / "product_x.svg"), width=72, alt=f"Pill bottle labelled {net.PRODUCT}")
     with text:
         st.markdown(
             f"**{net.PRODUCT}** is a fictional specialty drug. Suppliers ship starting materials to an API "
