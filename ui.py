@@ -10,6 +10,25 @@ import streamlit as st
 
 from risk import network as net
 
+# How the two models fit together (Methods and Workflow pages), as a Mermaid flowchart.
+MODEL_PIPELINE = """
+flowchart LR
+    data[("Five years of history<br/>supplier risk, events,<br/>shipments, demand")]
+    bn["`Bayesian network
+*why* disruptions happen`"]
+    hand["Weekly disruption and<br/>lot-rejection probabilities<br/>per supplier, next 52 weeks"]
+    mc["`Monte Carlo simulation
+*how much* is at risk`"]
+    dec["Mitigation decision<br/>dual source, safety stock,<br/>visibility"]
+    data --> bn
+    data -- "lead times, durations,<br/>demand, inventory policy" --> mc
+    bn --> hand --> mc --> dec
+"""
+MODEL_PIPELINE_ALT = (
+    "History feeds the Bayesian network, whose weekly disruption probabilities feed "
+    "the Monte Carlo simulation, which compares mitigations to inform a decision"
+)
+
 PAPERS = [
     {
         "citation": (

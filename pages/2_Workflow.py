@@ -3,6 +3,8 @@ from pathlib import Path
 import streamlit as st
 
 import ui
+from app_data import load_tables
+from risk.data import TABLE_SUMMARIES
 from ui import PAPERS
 
 ROOT = Path(__file__).parent.parent
@@ -102,6 +104,12 @@ with ui.card():
         "is sampled from a known ground-truth model, so each method can be checked against the "
         "true answer."
     )
+    tables = load_tables()
+    for tab, name in zip(st.tabs([f"{name}.csv" for name in tables]), tables):
+        with tab:
+            df = tables[name]
+            st.caption(f"{TABLE_SUMMARIES[name]} {len(df):,} rows × {len(df.columns)} columns; first 5 rows.")
+            st.dataframe(df.head(5), hide_index=True, width="stretch")
     st.page_link("pages/4_Data.py", label="Open the data page", icon=":material/table_view:")
 
 # --- 4. Models ----------------------------------------------------------------
@@ -113,6 +121,7 @@ with ui.card():
         "measures how much supply is at risk. Both live in `risk/` without Streamlit, are covered by pytest "
         "and are checked against the ground truth."
     )
+    st.mermaid_chart(ui.MODEL_PIPELINE, alt=ui.MODEL_PIPELINE_ALT)
     with st.container(horizontal=True):
         st.page_link("pages/5_Approaches.py", label="Methods", icon=":material/model_training:")
         st.page_link("pages/6_Bayesian_Network.py", label="Bayesian network", icon=":material/hub:")

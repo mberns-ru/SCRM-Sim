@@ -24,20 +24,6 @@ TAXONOMY = pd.DataFrame(
     index=[net.BN_LABELS[k] for k in net.RISK_TAXONOMY],
 )
 
-PIPELINE = """
-flowchart LR
-    data[("Five years of history<br/>supplier risk, events,<br/>shipments, demand")]
-    bn["`Bayesian network
-*why* disruptions happen`"]
-    hand["Weekly disruption and<br/>lot-rejection probabilities<br/>per supplier, next 52 weeks"]
-    mc["`Monte Carlo simulation
-*how much* is at risk`"]
-    dec["Mitigation decision<br/>dual source, safety stock,<br/>visibility"]
-    data --> bn
-    data -- "lead times, durations,<br/>demand, inventory policy" --> mc
-    bn --> hand --> mc --> dec
-"""
-
 BN_DIAGRAM = """
 flowchart LR
     subgraph IN["Inputs"]
@@ -121,11 +107,7 @@ ui.page_header(
 
 # --- How they fit together ----------------------------------------------------
 with ui.section("Overview", "How the models fit together", icon=":material/route:"):
-    st.mermaid_chart(
-        PIPELINE,
-        alt="History feeds the Bayesian network, whose weekly disruption probabilities feed "
-        "the Monte Carlo simulation, which compares mitigations to inform a decision",
-    )
+    st.mermaid_chart(ui.MODEL_PIPELINE, alt=ui.MODEL_PIPELINE_ALT)
     st.caption(
         "Vishnu et al. (2019) describe supply chain risk management as identify, assess, model, "
         "mitigate and monitor. The Bayesian network covers identifying and assessing risk; the "
