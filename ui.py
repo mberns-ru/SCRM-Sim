@@ -209,8 +209,7 @@ def _index(path: str) -> int:
 
 
 def page_header(title: str, subtitle: str | None = None) -> None:
-    """A small context line, the title, and a one-paragraph subtitle."""
-    st.caption(f"{net.PRODUCT} · Supply risk analysis")
+    """The title and a one-paragraph subtitle."""
     st.title(title, anchor=False)
     if subtitle:
         st.markdown(subtitle)

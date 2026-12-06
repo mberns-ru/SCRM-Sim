@@ -3,7 +3,7 @@ from pathlib import Path
 import streamlit as st
 
 import ui
-from bio_content import AWARDS, DEGREES, HOBBIES, LINKS, NAME, PROJECTS, SUMMARY, TECH_STACK
+from bio_content import AWARDS, DEGREES, LINKS, NAME, PROJECTS, SUMMARY, TECH_STACK
 
 ASSETS = Path(__file__).parent.parent / "assets"
 
@@ -50,12 +50,5 @@ with st.grid(3, gap="medium"):
                 st.link_button("GitHub", project["url"], icon=":material/code:")
                 if project["app"]:
                     st.link_button("Live app", project["app"], icon=":material/open_in_new:")
-
-# --- Hobbies ------------------------------------------------------------------
-st.subheader("Hobbies and interests", anchor=False)
-
-with st.grid(3, gap="medium"):
-    for filename, label, alt in HOBBIES:
-        st.image(str(ASSETS / filename), caption=label, alt=alt, width="stretch")
 
 ui.up_next("pages/1_Personal_Bio.py")

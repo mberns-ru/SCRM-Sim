@@ -873,7 +873,6 @@ change reviewed and verified in the running app.
     projects = "\n".join(f"- **{p['name']}:** {p['summary']} ({p['url']})" for p in bio.PROJECTS)
     awards = "\n".join(f"- **{a['title']}:** {a['caption']}" for a in bio.AWARDS)
     stack = "\n".join(f"- {g}: {', '.join(items)}" for g, items in bio.TECH_STACK.items())
-    hobbies = ", ".join(h[1].lower() for h in bio.HOBBIES)
     add("bio", "profile", f"About the author, {bio.NAME}", "bio", f"""
 {bio.NAME} built the Product X supply risk dashboard. Education: {"; ".join(f"{d}, {w}" for d, w in bio.DEGREES)}.
 {bio.SUMMARY} Links: {", ".join(f"{k} {v}" for k, v in bio.LINKS.items())}.
@@ -890,8 +889,6 @@ Awards:
 Projects:
 
 {projects}
-
-Hobbies and interests: {hobbies}.
 """)
 
     # ===== Glossary =====

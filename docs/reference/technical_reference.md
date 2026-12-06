@@ -1163,8 +1163,6 @@ Projects:
 - **Dose-response curve simulator:** 1st place, Bristol Myers Squibb Challenge at Rutgers (team lead). Lets scientists simulate and fit 2-, 4- and 5-parameter logistic and linear models, compare fits, and get suggested dilution schemes. (https://github.com/mberns-ru/BMS-Dose-Reponse)
 - **Square register analysis:** Sales analytics platform for a local café on Supabase (PostgreSQL) with role-based access, item margins, seasonality, and 14-90 day forecasts with Monte Carlo demand uncertainty and a Claude-powered analyst. (https://github.com/mberns-ru/square-register-analysis)
 
-Hobbies and interests: volunteering at a cat rescue, catching and releasing toads, watching movies.
-
 ## Glossary
 
 *Terms used across the dashboard, defined once.*

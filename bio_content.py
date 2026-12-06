@@ -84,9 +84,3 @@ AWARDS = [
         ),
     },
 ]
-
-HOBBIES = [
-    ("hobby_cat_rescue.jpg", "Volunteering at a cat rescue", "Two kittens, one black and white and one black, in a rescue enclosure"),
-    ("hobby_toads.jpg", "Catching and releasing toads", "A toad perched on the back of a hand"),
-    ("hobby_movies.jpg", "Watching movies", "Madeline holding a poster outside the New York Film Festival"),
-]

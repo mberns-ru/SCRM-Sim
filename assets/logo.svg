@@ -1,5 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="200" height="44" viewBox="0 0 200 44">
   <circle cx="16" cy="22" r="12" fill="#1B3A2F"/>
   <circle cx="30" cy="22" r="12" fill="#2FA866" fill-opacity="0.9"/>
-  <text x="52" y="29.5" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="500" fill="#1D2622">Supply Risk</text>
+  <text font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#1D2622">
+    <tspan x="52" y="19">Supply Chain</tspan>
+    <tspan x="52" y="37">Risk Simulation</tspan>
+  </text>
 </svg>
