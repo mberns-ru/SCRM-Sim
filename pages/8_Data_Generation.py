@@ -86,6 +86,27 @@ ui.kpi_row(
     ]
 )
 
+# --- The files behind it -------------------------------------------------------
+with ui.section("Dataset", "The files behind it", icon=":material/folder_open:"):
+    st.markdown(
+        "The generator writes seven CSV files, plus `ground_truth.json` for validation. Every page reads from "
+        f"these files; the rest of this page explains how they were made. {net.PRODUCT}, its suppliers and "
+        "sites are fictional."
+    )
+    with st.grid(len(TABLES), gap="small", min_column_width=190):
+        for name in TABLES:
+            with ui.surface("muted", height="stretch"):
+                st.markdown(f"**:material/description: `{name}.csv`**")
+                st.caption(SUMMARIES[name])
+                st.caption(f"{len(tables[name]):,} rows")
+    with st.expander("Columns and preview of each file", icon=":material/table_view:"):
+        for tab, (name, (desc, cols)) in zip(st.tabs([f"{n}.csv" for n in TABLES]), TABLES.items()):
+            with tab:
+                df = tables[name]
+                st.markdown(f"{desc} **{len(df):,} rows.**")
+                st.table(pd.DataFrame({"Column": list(cols), "Meaning": list(cols.values())}).set_index("Column"))
+                st.dataframe(df.head(200), hide_index=True, height=260, alt=f"First rows of {name}.csv")
+
 # --- Pipeline -------------------------------------------------------------------------
 PIPELINE = f"""digraph G {{
   rankdir=LR; bgcolor="transparent"; nodesep=0.25; ranksep=0.45;
@@ -472,26 +493,6 @@ ui.takeaway(
     f"{stock['late_short_delivery=yes,visibility=yes']:.0%}. These are the numbers the Bayesian network has "
     "to recover from the data alone."
 )
-
-# --- The files behind it -------------------------------------------------------
-with ui.section("Output", "The files behind it", icon=":material/folder_open:"):
-    st.markdown(
-        "The generator writes seven CSV files, plus `ground_truth.json` for validation. Every page reads from "
-        f"these files. {net.PRODUCT}, its suppliers and sites are fictional."
-    )
-    with st.grid(len(TABLES), gap="small", min_column_width=190):
-        for name in TABLES:
-            with ui.surface("muted", height="stretch"):
-                st.markdown(f"**:material/description: `{name}.csv`**")
-                st.caption(SUMMARIES[name])
-                st.caption(f"{len(tables[name]):,} rows")
-    with st.expander("Columns and preview of each file", icon=":material/table_view:"):
-        for tab, (name, (desc, cols)) in zip(st.tabs([f"{n}.csv" for n in TABLES]), TABLES.items()):
-            with tab:
-                df = tables[name]
-                st.markdown(f"{desc} **{len(df):,} rows.**")
-                st.table(pd.DataFrame({"Column": list(cols), "Meaning": list(cols.values())}).set_index("Column"))
-                st.dataframe(df.head(200), hide_index=True, height=260, alt=f"First rows of {name}.csv")
 
 ui.up_next("pages/8_Data_Generation.py")
 ui.data_sources_footer()
