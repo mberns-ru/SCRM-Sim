@@ -75,8 +75,9 @@ ui.takeaway(
 st.subheader("Where and when the network broke", anchor=False)
 st.caption(
     "The timeline under the map shows every disruption as a bar, one row per supplier, so you can see how "
-    "long each lasted and where they overlapped. Drag along it, or click anywhere on it, to move through "
-    "the five years; click a bar to see the network when that disruption started."
+    "long each lasted and where they overlapped. Press Play to watch the five years go by, drag the slider "
+    "or click anywhere on the timeline to move through them, and click a bar to see the network when that "
+    "disruption started."
 )
 
 # Gantt rows, top to bottom: the two single-source suppliers, the backup, then the others.
@@ -109,14 +110,21 @@ EPISODES = events.assign(
 )
 EVENT_WEEKS = sorted(events["start_week"].unique())
 
+FRAME_SECONDS = 0.45  # animation speed while playing
+WEEKS_PER_FRAME = 2  # about a minute for the five years
+# The x axis is pinned to the five years, so the chart starts at the first week.
+TIME = alt.Scale(domain=[WEEKS["start"].iloc[0].isoformat(), WEEKS["end"].iloc[-1].isoformat()], nice=False)
+
 if not isinstance(st.session_state.get("net_week"), int):
-    st.session_state["net_week"] = int(EVENT_WEEKS[-1])
+    st.session_state["net_week"] = 0
+st.session_state.setdefault("net_playing", False)
 
 
 def on_timeline() -> None:
     """Move to the week the user scrubbed to or the disruption they clicked. Both selections are
     kept by the chart, so act only on the one that changed. A click on a bar can also nudge the
     scrub selection, so the bar is checked last and wins."""
+    st.session_state["net_playing"] = False
     selection = st.session_state["event_timeline"].selection
     seen = st.session_state.setdefault("timeline_seen", {})
     for name, field in (("scrub", "week"), ("pick", "start_week")):
@@ -127,14 +135,38 @@ def on_timeline() -> None:
 
 
 def step(direction: int) -> None:
+    st.session_state["net_playing"] = False
     week = st.session_state["net_week"]
     candidates = [w for w in EVENT_WEEKS if (w < week if direction < 0 else w > week)]
     if candidates:
         st.session_state["net_week"] = int(candidates[-1] if direction < 0 else candidates[0])
 
 
-@st.fragment
+def toggle_play() -> None:
+    playing = not st.session_state["net_playing"]
+    if playing and st.session_state["net_week"] >= net.N_WEEKS - 1:
+        st.session_state["net_week"] = 0  # play again from the start
+    st.session_state["net_playing"] = playing
+
+
+def stop_play() -> None:
+    st.session_state["net_playing"] = False
+
+
+playing_now = st.session_state["net_playing"]
+
+
+@st.fragment(run_every=FRAME_SECONDS if playing_now else None)
 def network_over_time() -> None:
+    # Animation: while playing, every timed rerun of this fragment advances the week. The timer is set
+    # when the page runs, so starting or stopping it needs one full rerun.
+    if st.session_state["net_playing"] != playing_now:
+        st.rerun()
+    if st.session_state["net_playing"]:
+        if st.session_state["net_week"] >= net.N_WEEKS - 1:
+            st.session_state["net_playing"] = False
+            st.rerun()
+        st.session_state["net_week"] = min(st.session_state["net_week"] + WEEKS_PER_FRAME, net.N_WEEKS - 1)
     week = st.session_state["net_week"]
     active = events[(events["start_week"] <= week) & (week < events["start_week"] + events["duration_wk"])]
     disrupted = {
@@ -142,6 +174,16 @@ def network_over_time() -> None:
     }
     with ui.card(name="network-over-time"):
         show_network("data_network_view", disrupted=disrupted, default="Map")
+
+        play, slider = st.columns([1, 6], vertical_alignment="bottom")
+        with play:
+            st.button("Pause" if playing_now else "Play",
+                      icon=":material/pause:" if playing_now else ":material/play_arrow:", type="primary",
+                      on_click=toggle_play, width="stretch", key="net_play",
+                      help="Animate the five years: the map and the timeline step through them.")
+        with slider:
+            st.select_slider("Week", options=range(net.N_WEEKS), key="net_week", on_change=stop_play,
+                      format_func=lambda w: f"{date_of(w):%b %d, %Y}", label_visibility="collapsed")
 
         # The timeline, Gantt style: one near-invisible bar per week across the whole chart (press or
         # drag anywhere to scrub), under one bar per disruption in its supplier's row (click one to
@@ -154,7 +196,7 @@ def network_over_time() -> None:
             alt.Chart(WEEKS)
             .mark_rect(opacity=0.001, cursor="ew-resize")
             .encode(
-                x=alt.X("start:T", title=None, axis=alt.Axis(format="%Y", tickCount="year", grid=True)),
+                x=alt.X("start:T", title=None, scale=TIME, axis=alt.Axis(format="%Y", tickCount="year", grid=True)),
                 x2="end:T",
                 y=alt.Y("lo:Q", axis=ROW_AXIS, scale=ROWS),
                 y2="hi:Q",
@@ -172,7 +214,7 @@ def network_over_time() -> None:
             alt.Chart(EPISODES.assign(running=running))
             .mark_rect(cornerRadius=2, cursor="pointer", stroke="white", strokeWidth=0.5)
             .encode(
-                x="start:T",
+                x=alt.X("start:T", scale=TIME),
                 x2="end:T",
                 y=alt.Y("lo:Q", axis=ROW_AXIS, scale=ROWS),
                 y2="hi:Q",
@@ -192,7 +234,7 @@ def network_over_time() -> None:
         marker = (
             alt.Chart(WEEKS[WEEKS["week"] == week])
             .mark_rule(color="#0f172a", strokeWidth=2)
-            .encode(x="start:T", y=alt.Y("lo:Q", axis=ROW_AXIS, scale=ROWS), y2="hi:Q")
+            .encode(x=alt.X("start:T", scale=TIME), y=alt.Y("lo:Q", axis=ROW_AXIS, scale=ROWS), y2="hi:Q")
         )
         st.altair_chart(
             (weeks_layer + row_lines + bars + marker).configure(background="transparent"),

@@ -41,6 +41,10 @@ def chain_dot(states: list[str], P: np.ndarray, counts: np.ndarray | None = None
         seen = not np.isnan(P[i]).any()
         style = "" if seen else ', style="filled,dashed", label=<' + s + '<BR/><FONT POINT-SIZE="9">not seen</FONT>>'
         lines.append(f'  "{s}" [fillcolor="{fill}"{style}];')
+    # Invisible links keep the states in one row in order, so a chain with unseen (unlinked) states is laid
+    # out, and scaled, like a full one instead of as a tall stack of oversized circles.
+    for a, b in zip(states, states[1:]):
+        lines.append(f'  "{a}" -> "{b}" [style=invis];')
     for i, a in enumerate(states):
         for j, b in enumerate(states):
             p = P[i, j]
