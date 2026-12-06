@@ -136,8 +136,8 @@ DATA_SOURCES = {
 # navigation from this list and each page's "Next" link uses it, so the order lives in one place.
 PAGES = [
     ("pages/3_Problem.py", "Problem", "Product X, its supply network and the questions to answer."),
-    ("pages/4_Data.py", "Data", "Five years of synthetic history: disruptions, shipments and demand."),
-    ("pages/8_Data_Generation.py", "Data generation", "How the data was made: public sources, Markov chains and the ground truth."),
+    ("pages/8_Data_Generation.py", "Data generation", "How the data was made: public sources, Markov chains, the ground truth and the files."),
+    ("pages/4_Data.py", "Data analysis", "Five years of history: disruptions, shipments and demand."),
     ("pages/5_Approaches.py", "Methods", "Bayesian network and Monte Carlo simulation, and how they are validated."),
     ("pages/6_Bayesian_Network.py", "Bayesian network", "Which suppliers are likely to be disrupted, and why."),
     ("pages/7_Monte_Carlo.py", "Monte Carlo", "How much supply is at risk, and which mitigation helps most."),
@@ -172,7 +172,7 @@ _SURFACE_CSS = "\n".join(
 )
 # Subpages sit indented under their parent in the sidebar, behind a thin guide line, with a slightly
 # smaller label. Streamlit's navigation has no nesting, so this targets each subpage's link by its URL.
-SUBPAGES = ["Data_Generation"]  # URL paths (the page file name without its number prefix)
+SUBPAGES: list[str] = []  # URL paths (the page file name without its number prefix)
 _SUBPAGE_CSS = "\n".join(
     f"""
 [data-testid="stSidebarNav"] a[data-testid="stSidebarNavLink"][href$="/{path}"] {{

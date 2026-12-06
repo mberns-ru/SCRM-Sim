@@ -10,8 +10,8 @@ ui.apply_style()
 ICONS = {
     "pages/1_Personal_Bio.py": ":material/person:",
     "pages/3_Problem.py": ":material/help:",
-    "pages/4_Data.py": ":material/database:",
     "pages/8_Data_Generation.py": ":material/science:",
+    "pages/4_Data.py": ":material/database:",
     "pages/5_Approaches.py": ":material/model_training:",
     "pages/6_Bayesian_Network.py": ":material/hub:",
     "pages/7_Monte_Carlo.py": ":material/casino:",
@@ -26,7 +26,7 @@ def page(i: int) -> st.Page:
     return st.Page(path, title=title, icon=ICONS[path], default=i == 0)
 
 
-# Navigation follows ui.PAGES: the analysis (problem -> data -> how the data was generated -> methods),
+# Navigation follows ui.PAGES: the analysis (problem -> how the data was generated -> data analysis -> methods),
 # the models and the simulator, the executive summary, then the presenter and the engineering workflow.
 PAGES = [page(i) for i in range(len(ui.PAGES))]
 current = st.navigation(

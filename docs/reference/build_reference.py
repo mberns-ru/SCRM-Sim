@@ -129,7 +129,7 @@ class Facts:
                 "worst_p": float(base_result["p_stockout_week"].max()),
             })
 
-        # History facts (same as the Data page).
+        # History facts (same as the Data analysis page).
         ev = self.events
         self.weeks_down = ev.groupby("node_id")["duration_wk"].sum()
         ships = t["shipments"]
@@ -153,10 +153,11 @@ GROUPS = [
      "What the project is, the bottom line and how the dashboard is organized."),
     ("problem", "Problem", "pages/3_Problem.py",
      "Product X, its supply network and the three questions the analysis answers."),
-    ("data", "Data", "pages/4_Data.py",
-     "The five-year history: tables, disruptions, shipments and demand."),
     ("generation", "Data generation", "pages/8_Data_Generation.py",
-     "How the data was made: three real public data sources, Markov chains and the ground-truth model."),
+     "How the data was made: three real public data sources, Markov chains, the ground-truth model and the "
+     "files it writes."),
+    ("data", "Data analysis", "pages/4_Data.py",
+     "The five-year history: disruptions, shipments and demand."),
     ("methods", "Methods", "pages/5_Approaches.py",
      "Why a Bayesian network and a Monte Carlo simulation, how they connect and how they are validated."),
     ("bn", "Bayesian network", "pages/6_Bayesian_Network.py",
@@ -226,9 +227,9 @@ Bottom line of the Product X analysis for the forecast year starting {net.HORIZO
 """)
     nav = "\n".join(f"- **{title}** (`{path}`): {summary}" for path, title, summary in ui.PAGES)
     add("overview", "navigation", "Pages of the dashboard and how to navigate", "how-to", f"""
-The Product X dashboard has {len(ui.PAGES)} pages, grouped in the sidebar as Analysis (Problem, Data, Data
-generation, Methods), Models (Bayesian network, Monte Carlo, Scenario simulator), Summary (Executive
-summary) and About (Bio, Workflow). Data generation is a subpage of Data and is shown indented under it.
+The Product X dashboard has {len(ui.PAGES)} pages, grouped in the sidebar as Analysis (Problem, Data generation, Data
+analysis, Methods), Models (Bayesian network, Monte Carlo, Scenario simulator), Summary (Executive
+summary) and About (Bio, Workflow).
 Each page ends with Back and Next links in this order:
 
 {nav}
@@ -312,7 +313,7 @@ By cause (median length in weeks):
 {table(["Cause", "Episodes", "Median weeks"], cause_rows)}
 
 {top_sup} accounts for {pct(F.weeks_down[top_sup] / F.weeks_down.sum())} of all supplier-weeks lost. Because
-SUP_INT is a single source, it is the supplier to model first. On the Data page, a map and a Gantt timeline
+SUP_INT is a single source, it is the supplier to model first. On the Data analysis page, a map and a Gantt timeline
 show every episode; dragging along the timeline, or the Previous / Next buttons, moves through the five
 years and highlights the suppliers down in the chosen week.
 """)
@@ -322,7 +323,7 @@ years and highlights the suppliers down in the chosen week.
         df = F.tables[name]
         catalog.append(f"**{name}.csv** ({len(df):,} rows): {desc}\n\n"
                        + "\n".join(f"- `{c}`: {d}" for c, d in cols.items()))
-    add("data", "catalog", "The data files and their columns", "data", f"""
+    add("generation", "catalog", "The data files and their columns", "data", f"""
 The Product X dataset is a set of CSV files in `data/` written by `data/generate_data.py`, plus
 `ground_truth.json` (the true parameters, for validation only). Each file and its columns:
 
