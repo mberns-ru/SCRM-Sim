@@ -59,9 +59,20 @@ with ui.section("Forward reasoning", "What if a driver changes?", icon=":materia
     graph_slot = st.empty()
     st.caption(
         "Six risk drivers (three from real public data: geopolitical risk, natural hazards and FDA regulatory "
-        "actions) feed two events. Dual sourcing and supply visibility are mitigations that weaken the later links."
+        "actions) feed two events. Dual sourcing and supply visibility are mitigations that weaken the later links. "
+        "Each event shows its probability, and each link shows how much the evidence set below "
+        "moves the probability of the node it points to along that link, in percentage points: "
+        "**:red[red]** raises risk, **:green[green]** lowers it, black leaves it unchanged."
     )
-    st.markdown("**Set the evidence.** Set any driver you know; the network averages over the ones left unknown.")
+    def reset_evidence():
+        for var in bn.ROOTS:
+            st.session_state[f"ev_{var}"] = UNKNOWN
+
+    with st.container(horizontal=True, vertical_alignment="center"):
+        st.markdown("**Set the evidence.** Set any driver you know; the network averages over the ones left unknown.")
+        st.space("stretch")
+        st.button("Reset", icon=":material/restart_alt:", on_click=reset_evidence, key="ev_reset",
+                  disabled=all(st.session_state.get(f"ev_{v}", UNKNOWN) == UNKNOWN for v in bn.ROOTS))
     with st.grid(4, gap="medium"):
         for var in bn.ROOTS:
             choice = st.segmented_control(
@@ -88,7 +99,7 @@ with ui.section("Forward reasoning", "What if a driver changes?", icon=":materia
     ])
 
 graph_slot.graphviz_chart(
-    bn.to_dot(highlight=evidence),
+    bn.to_dot(highlight=evidence, effects=bn.evidence_effects(model, evidence)),
     width="stretch",
     alt="Bayesian network: geopolitical, hazard, financial and regulatory drivers cause supply disruptions; "
     "audit, utilization and regulatory drivers cause quality failures; both lead to late deliveries, then "

@@ -44,6 +44,22 @@ def test_mitigations_reduce_risk(fitted):
         model, "downstream_stockout", {"visibility": "no"})
 
 
+def test_evidence_effects_on_links(fitted):
+    model, _ = fitted
+    nodes, edges = bn.evidence_effects(model)
+    assert all(v == 0 for v in edges.values()) and all(abs(p - p0) < 1e-12 for p, p0 in nodes.values())
+    nodes, edges = bn.evidence_effects(model, {"geopolitical_risk": "high"})
+    p, p0 = nodes["supply_disruption"]
+    assert edges[("geopolitical_risk", "supply_disruption")] > 0
+    assert np.isclose(edges[("geopolitical_risk", "supply_disruption")], p - p0)  # sole evidence: the whole change
+    assert edges[("supply_disruption", "late_short_delivery")] > 0
+    assert edges[("natural_hazard", "supply_disruption")] == 0
+    _, edges = bn.evidence_effects(model, {"dual_sourced": "yes"})
+    assert edges[("dual_sourced", "late_short_delivery")] < 0
+    dot = bn.to_dot({"dual_sourced": "yes"}, bn.evidence_effects(model, {"dual_sourced": "yes"}))
+    assert bn.DOWN in dot and bn.UP not in dot
+
+
 def test_diagnosis_ranks_disruption_above_drivers(fitted):
     model, _ = fitted
     diag = bn.diagnose(model).set_index("variable")

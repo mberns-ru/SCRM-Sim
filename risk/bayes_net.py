@@ -17,6 +17,7 @@ Validation: learned CPTs against ground_truth.json, and a held-out year scored w
 score and a calibration table.
 """
 
+import html
 import warnings
 from itertools import product
 
@@ -378,20 +379,94 @@ def handoff(model, supplier_weekly, horizon_start, horizon=52, overrides=None):
     return pd.DataFrame(p_d).T, pd.DataFrame(p_q).T, pd.DataFrame(summary)
 
 
-def to_dot(highlight=None):
-    """Graphviz DOT source for the DAG, colored by Wang & Jie category."""
+def _ancestors(var):
+    out, stack = set(), list(bn_parents(var))
+    while stack:
+        p = stack.pop()
+        if p not in out:
+            out.add(p)
+            stack.extend(bn_parents(p))
+    return out
+
+
+def evidence_effects(model, evidence=None):
+    """What the evidence does to each event node and along each link of the DAG.
+
+    Returns (nodes, edges). `nodes` maps every non-root variable to (P(yes | evidence),
+    P(yes) with no evidence). `edges` maps each (parent, child) link to the change in
+    P(child = yes), in probability units, that flows along that link:
+      - from a root driver: P(child | e) - P(child | e without that driver's evidence)
+        (zero when the driver is unknown);
+      - from an intermediate event a: the first-order effect
+        [P(a | e) - P(a | e without a's upstream evidence)] x [P(child | a=yes, e) - P(child | a=no, e)].
+    """
+    evidence = dict(evidence or {})
+    inference = VariableElimination(model)
+    p = lambda var, ev: p_yes(model, var, ev, inference)  # noqa: E731
+    nodes = {v: (p(v, evidence), p(v, {})) for v in net.BN_STATES if v not in ROOTS}
+    edges = {}
+    for a, b in net.BN_EDGES:
+        if a in ROOTS:
+            if a not in evidence:
+                edges[(a, b)] = 0.0
+                continue
+            without = {k: s for k, s in evidence.items() if k != a}
+            edges[(a, b)] = nodes[b][0] - p(b, without)
+        else:
+            upstream = _ancestors(a)
+            shift = nodes[a][0] - p(a, {k: s for k, s in evidence.items() if k not in upstream})
+            slope = p(b, {**evidence, a: "yes"}) - p(b, {**evidence, a: "no"})
+            edges[(a, b)] = shift * slope
+    return nodes, edges
+
+
+UP, DOWN, FLAT = "#B3261E", "#1E7A46", "#222222"  # risk up (red), risk down (green), no change (black)
+
+
+def _change_color(delta_pp):
+    r = round(delta_pp, 1)
+    return UP if r > 0 else DOWN if r < 0 else FLAT
+
+
+def to_dot(highlight=None, effects=None):
+    """Graphviz DOT source for the DAG, colored by Wang & Jie category.
+
+    `highlight` is the evidence ({var: state}); those nodes get a dark border and their state.
+    `effects` is the output of `evidence_effects`: event nodes then show P(yes) and its change
+    vs. no evidence, and each link is labeled (also with no evidence, so the layout stays put) with the change it carries (red: risk up, green:
+    risk down, black: no change).
+    """
     colors = {"External": "#DCEAF3", "Internal": "#F3E7C4", "Mitigation": "#DDEFE2", "Outcome": "#F6DCD2"}
+    highlight = highlight or {}
+    nodes, edges = effects if effects else ({}, {})
     lines = [
         "digraph BN {",
-        '  rankdir=LR; bgcolor="transparent"; nodesep=0.25; ranksep=0.6;',
+        '  rankdir=LR; bgcolor="transparent"; nodesep=0.25; ranksep=0.9;',
         '  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=11, color="#8A938E"];',
-        '  edge [color="#8A938E"];',
+        '  edge [color="#8A938E", fontname="Helvetica", fontsize=10];',
     ]
     for var in net.BN_STATES:
         fill = colors[net.BN_CATEGORY[var].split(":")[0]]
-        pen = ', penwidth=2.5, color="#1B3A2F"' if highlight and var in highlight else ""
-        lines.append(f'  {var} [label="{net.BN_LABELS[var]}", fillcolor="{fill}"{pen}];')
+        pen = ', penwidth=2.5, color="#1B3A2F"' if var in highlight else ""
+        name = html.escape(net.BN_LABELS[var])
+        if var in highlight:
+            label = f"<{name}<BR/><B>= {html.escape(str(highlight[var]))}</B>>"
+        elif var in nodes:
+            p, p0 = nodes[var]
+            d = (p - p0) * 100
+            c = _change_color(d)
+            label = f'<{name}<BR/><B>{p:.1%}</B> <FONT COLOR="{c}">({"0.0" if c == FLAT else f"{d:+.1f}"} pp)</FONT>>'
+        else:
+            label = f'"{name}"'
+        lines.append(f"  {var} [label={label}, fillcolor=\"{fill}\"{pen}];")
     for a, b in net.BN_EDGES:
-        lines.append(f"  {a} -> {b};")
+        if (a, b) in edges:
+            d = edges[(a, b)] * 100
+            c = _change_color(d)
+            text = "0.0 pp" if c == FLAT else f"{d:+.1f} pp"
+            width = 1.0 if c == FLAT else 2.0
+            lines.append(f'  {a} -> {b} [label=" {text} ", color="{c}", fontcolor="{c}", penwidth={width}];')
+        else:
+            lines.append(f"  {a} -> {b};")
     lines.append("}")
     return "\n".join(lines)
