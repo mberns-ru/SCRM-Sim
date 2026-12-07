@@ -235,6 +235,14 @@ def toggle_play() -> None:
     st.session_state["sim_playing"] = playing
 
 
+def on_slider() -> None:
+    """The user moved the week slider. While playing it is disabled, and every timed rerun also sends the
+    browser's last-known slider value, which lags the animation; ignoring it then keeps a stale value
+    from rewinding playback."""
+    if not st.session_state["sim_playing"]:
+        st.session_state["sim_week"] = st.session_state["sim_week_slider"]
+
+
 playing_now = st.session_state["sim_playing"]
 
 
@@ -259,8 +267,10 @@ def network_over_time() -> None:
                       type="primary", on_click=toggle_play, width="stretch", key="sim_play",
                       help="Animate the year: the map and chart step through all 52 weeks.")
         with ctl:
-            week = st.slider("Week of the forecast year", 1, H, key="sim_week",
-                             help="Drag to move through the year; the map and the chart follow.")
+            week = st.session_state["sim_week"]
+            st.session_state["sim_week_slider"] = week
+            st.slider("Week of the forecast year", 1, H, key="sim_week_slider", on_change=on_slider,
+                      disabled=playing_now, help="Drag to move through the year; the map and the chart follow.")
         with btn:
             st.button("Worst week", icon=":material/skip_next:", on_click=jump_to_worst, width="stretch",
                       key="sim_worst", help=f"Week {worst + 1}, when a stockout is most likely under the current plan.")

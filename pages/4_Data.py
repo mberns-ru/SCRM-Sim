@@ -115,6 +115,70 @@ WEEKS_PER_FRAME = 2  # about a minute for the five years
 # The x axis is pinned to the five years, so the chart starts at the first week.
 TIME = alt.Scale(domain=[WEEKS["start"].iloc[0].isoformat(), WEEKS["end"].iloc[-1].isoformat()], nice=False)
 
+# The timeline, Gantt style: one near-invisible bar per week across the whole chart (press or drag
+# anywhere to scrub), under one bar per disruption in its supplier's row (click one to jump to its start).
+# Disruptions running in the chosen week are solid; the rest are faded. The spec is built once per page
+# run; each animation frame only sets the `week` parameter, because rebuilding and validating the Altair
+# chart took longer than a frame.
+week_param = alt.param(name="week", value=0)
+scrub = alt.selection_point(name="scrub", fields=["week"], on="pointerdown, pointermove[event.buttons > 0]", clear=False)
+pick = alt.selection_point(name="pick", fields=["start_week"], on="click", clear=False)
+weeks_layer = (
+    alt.Chart(WEEKS)
+    .mark_rect(opacity=0.001, cursor="ew-resize")
+    .encode(
+        x=alt.X("start:T", title=None, scale=TIME, axis=alt.Axis(format="%Y", tickCount="year", grid=True)),
+        x2="end:T",
+        y=alt.Y("lo:Q", axis=ROW_AXIS, scale=ROWS),
+        y2="hi:Q",
+        tooltip=alt.value(None),
+    )
+    .add_params(scrub)
+)
+row_lines = (
+    alt.Chart(pd.DataFrame({"row": range(len(GANTT_ROWS))}))
+    .mark_rule(color="#e5e7eb", strokeWidth=1)
+    .encode(y=alt.Y("row:Q", axis=ROW_AXIS, scale=ROWS))
+)
+bars = (
+    alt.Chart(EPISODES)
+    .mark_rect(cornerRadius=2, cursor="pointer", stroke="white", strokeWidth=0.5)
+    .encode(
+        x=alt.X("start:T", scale=TIME),
+        x2="end:T",
+        y=alt.Y("lo:Q", axis=ROW_AXIS, scale=ROWS),
+        y2="hi:Q",
+        color=alt.Color("cause:N", scale=alt.Scale(domain=ui.CAUSES, range=ui.CAUSE_COLORS),
+                        legend=alt.Legend(orient="top", direction="horizontal", title=None)),
+        opacity=alt.condition("datum.start_week <= week && week < datum.start_week + datum.duration_wk",
+                              alt.value(1.0), alt.value(0.45)),
+        tooltip=[
+            alt.Tooltip("node_id:N", title="Supplier"),
+            alt.Tooltip("start:T", title="Started"),
+            alt.Tooltip("end:T", title="Ended"),
+            alt.Tooltip("duration_wk:Q", title="Weeks"),
+            alt.Tooltip("cause:N", title="Cause"),
+        ],
+    )
+    .add_params(pick)
+)
+marker = (
+    alt.Chart(WEEKS)
+    .transform_filter("datum.week == week")
+    .mark_rule(color="#0f172a", strokeWidth=2)
+    .encode(x=alt.X("start:T", scale=TIME), y=alt.Y("lo:Q", axis=ROW_AXIS, scale=ROWS), y2="hi:Q")
+)
+TIMELINE_SPEC = (
+    (weeks_layer + row_lines + bars + marker).add_params(week_param).configure(background="transparent").to_dict()
+)
+
+
+def timeline_spec(week: int) -> dict:
+    """The timeline spec with the chosen week set (a shallow copy; the shared spec is not changed)."""
+    params = [{**p, "value": week} if p["name"] == "week" else p for p in TIMELINE_SPEC["params"]]
+    return {**TIMELINE_SPEC, "params": params}
+
+
 if not isinstance(st.session_state.get("net_week"), int):
     st.session_state["net_week"] = 0
 st.session_state.setdefault("net_playing", False)
@@ -149,8 +213,12 @@ def toggle_play() -> None:
     st.session_state["net_playing"] = playing
 
 
-def stop_play() -> None:
-    st.session_state["net_playing"] = False
+def on_slider() -> None:
+    """The user moved the slider. While playing it is disabled, and every timed rerun also sends the
+    browser's last-known slider value, which lags the animation; ignoring it then keeps a stale value
+    from rewinding or stopping playback."""
+    if not st.session_state["net_playing"]:
+        st.session_state["net_week"] = st.session_state["net_week_slider"]
 
 
 playing_now = st.session_state["net_playing"]
@@ -182,62 +250,13 @@ def network_over_time() -> None:
                       on_click=toggle_play, width="stretch", key="net_play",
                       help="Animate the five years: the map and the timeline step through them.")
         with slider:
-            st.select_slider("Week", options=range(net.N_WEEKS), key="net_week", on_change=stop_play,
-                      format_func=lambda w: f"{date_of(w):%b %d, %Y}", label_visibility="collapsed")
+            st.session_state["net_week_slider"] = week
+            st.select_slider("Week", options=range(net.N_WEEKS), key="net_week_slider", on_change=on_slider,
+                             disabled=playing_now, format_func=lambda w: f"{date_of(w):%b %d, %Y}",
+                             label_visibility="collapsed")
 
-        # The timeline, Gantt style: one near-invisible bar per week across the whole chart (press or
-        # drag anywhere to scrub), under one bar per disruption in its supplier's row (click one to
-        # jump to its start). Disruptions running in the chosen week are solid; the rest are faded.
-        scrub = alt.selection_point(
-            name="scrub", fields=["week"], on="pointerdown, pointermove[event.buttons > 0]", clear=False
-        )
-        pick = alt.selection_point(name="pick", fields=["start_week"], on="click", clear=False)
-        weeks_layer = (
-            alt.Chart(WEEKS)
-            .mark_rect(opacity=0.001, cursor="ew-resize")
-            .encode(
-                x=alt.X("start:T", title=None, scale=TIME, axis=alt.Axis(format="%Y", tickCount="year", grid=True)),
-                x2="end:T",
-                y=alt.Y("lo:Q", axis=ROW_AXIS, scale=ROWS),
-                y2="hi:Q",
-                tooltip=alt.value(None),
-            )
-            .add_params(scrub)
-        )
-        row_lines = (
-            alt.Chart(pd.DataFrame({"row": range(len(GANTT_ROWS))}))
-            .mark_rule(color="#e5e7eb", strokeWidth=1)
-            .encode(y=alt.Y("row:Q", axis=ROW_AXIS, scale=ROWS))
-        )
-        running = EPISODES["event_id"].isin(active["event_id"])
-        bars = (
-            alt.Chart(EPISODES.assign(running=running))
-            .mark_rect(cornerRadius=2, cursor="pointer", stroke="white", strokeWidth=0.5)
-            .encode(
-                x=alt.X("start:T", scale=TIME),
-                x2="end:T",
-                y=alt.Y("lo:Q", axis=ROW_AXIS, scale=ROWS),
-                y2="hi:Q",
-                color=alt.Color("cause:N", scale=alt.Scale(domain=ui.CAUSES, range=ui.CAUSE_COLORS),
-                                legend=alt.Legend(orient="top", direction="horizontal", title=None)),
-                opacity=alt.condition("datum.running", alt.value(1.0), alt.value(0.45)),
-                tooltip=[
-                    alt.Tooltip("node_id:N", title="Supplier"),
-                    alt.Tooltip("start:T", title="Started"),
-                    alt.Tooltip("end:T", title="Ended"),
-                    alt.Tooltip("duration_wk:Q", title="Weeks"),
-                    alt.Tooltip("cause:N", title="Cause"),
-                ],
-            )
-            .add_params(pick)
-        )
-        marker = (
-            alt.Chart(WEEKS[WEEKS["week"] == week])
-            .mark_rule(color="#0f172a", strokeWidth=2)
-            .encode(x=alt.X("start:T", scale=TIME), y=alt.Y("lo:Q", axis=ROW_AXIS, scale=ROWS), y2="hi:Q")
-        )
-        st.altair_chart(
-            (weeks_layer + row_lines + bars + marker).configure(background="transparent"),
+        st.vega_lite_chart(
+            timeline_spec(week),
             height=230,
             on_select=on_timeline,
             key="event_timeline",
